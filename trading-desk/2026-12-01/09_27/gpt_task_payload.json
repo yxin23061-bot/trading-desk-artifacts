@@ -1,0 +1,25 @@
+{
+  "NO_POSTHOC_RECONSTRUCTION": true,
+  "NO_WEB_SEARCH_FOR_TRADING_DATA": true,
+  "SOURCE_OF_TRUTH": "PRODUCTION_ARTIFACT_ONLY",
+  "artifact_hash": "51c18cebc5e7fb4935f3a9c30022cf5d23e8f5273b521cfaf5df5bcc1e7ef9e6",
+  "artifact_id": "2026-12-01:09:27:structure",
+  "created_at": "2026-12-01T09:37:57.536978+08:00",
+  "data_status": "DATA_GAP",
+  "generated_at": "2026-12-01T09:37:57.536978+08:00",
+  "historical_trigger_allowed": false,
+  "provider": "HiThink",
+  "recovery_status": "RECOVERED_STRUCTURE",
+  "render_lines": [
+    "【Trading Desk｜09:27｜恢复状态】",
+    "交易日：2026-12-01",
+    "已恢复节点结构；当时行情及触发未验证，不补认交易。",
+    "早盘候选缺口保留；后续全A扫描独立运行。"
+  ],
+  "slot": "09:27",
+  "slot_id": "09:27",
+  "trade_date": "2026-12-01",
+  "trading_date": "2026-12-01",
+  "trading_day_id": "CN_A_20261201",
+  "trigger_verification": "UNVERIFIED_TRIGGER"
+}
