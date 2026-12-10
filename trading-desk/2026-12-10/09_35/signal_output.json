@@ -1,0 +1,299 @@
+{
+  "generated_at": "2026-12-10T09:42:26.581776+08:00",
+  "intraday_tracking": {
+    "A_CHAIN": "DATA_GAP",
+    "B_CHAIN": "JOB_FAILED",
+    "admission": {
+      "admission_mode": "FAILOVER_DISCOVERY",
+      "chain": "B",
+      "count_unit": "UNIQUE_CODE_STRATEGY_SOURCE",
+      "coverage": {
+        "display_name": "涨停原因分组强度",
+        "full_market_sector_coverage": false,
+        "mapped_scanner_rows": 0,
+        "scanner_rows": 0,
+        "scope": "LIMIT_UP_REASON_GROUP_STRENGTH",
+        "source": "HITHINK_LIMIT_UP_POOL",
+        "source_pool_rows": null
+      },
+      "independent_audit": {
+        "agent": "AuditAgent",
+        "event_count": 0,
+        "model_only": true,
+        "real_trading_enabled": false,
+        "status": "PASS"
+      },
+      "not_evaluated_candidates": [],
+      "observed_at": "2026-12-10T09:42:26.581776+08:00",
+      "opportunities": [],
+      "opportunity_observations": [],
+      "opportunity_reconciliation": {
+        "accounted_candidates": 0,
+        "first_rejection_counts": {},
+        "not_evaluated_candidates": 0,
+        "not_evaluated_reason_counts": {},
+        "outcomes": {},
+        "scanner_hits": 0,
+        "status": "PASS",
+        "unique_opportunities": 0,
+        "unique_scanner_candidates": 0
+      },
+      "qualification_data_status": "NOT_EVALUATED",
+      "qualification_rule_version": "CANONICAL_ENTRY_V2_20260916",
+      "rows": [],
+      "slot": "09:35",
+      "summary": {
+        "DATA_INSUFFICIENT": 0,
+        "EXECUTABLE": 0,
+        "EXISTING_SIGNAL": 0,
+        "FILLED": 0,
+        "MERGED_STRATEGY_VOTE": 0,
+        "NEW_SIGNAL": 0,
+        "QUALIFIED": 0,
+        "STRATEGY_REJECTED": 0,
+        "all_rejection_counts": {},
+        "evaluated_setups": 0,
+        "execution_rejection_counts": {},
+        "first_rejection_counts": {},
+        "qualified_opportunities": 0
+      },
+      "trade_date": "2026-12-10"
+    },
+    "alert_error": null,
+    "alert_events": [],
+    "chain_errors": {},
+    "funnel": {
+      "admission_mode": "FAILOVER_DISCOVERY",
+      "admission_status": "AUDITED",
+      "buy_event_count": 0,
+      "confirmed_signals": 0,
+      "data_insufficient": 0,
+      "executable_signals": 0,
+      "execution_rejection_counts": {},
+      "existing_signals": 0,
+      "exit_event_count": 0,
+      "model_fills": 0,
+      "not_evaluated_candidates": 0,
+      "observed_new_signals": 0,
+      "opportunity_reconciliation": {
+        "accounted_candidates": 0,
+        "first_rejection_counts": {},
+        "not_evaluated_candidates": 0,
+        "not_evaluated_reason_counts": {},
+        "outcomes": {},
+        "scanner_hits": 0,
+        "status": "PASS",
+        "unique_opportunities": 0,
+        "unique_scanner_candidates": 0
+      },
+      "qualification_coverage": {
+        "display_name": "涨停原因分组强度",
+        "full_market_sector_coverage": false,
+        "mapped_scanner_rows": 0,
+        "scanner_rows": 0,
+        "scope": "LIMIT_UP_REASON_GROUP_STRENGTH",
+        "source": "HITHINK_LIMIT_UP_POOL",
+        "source_pool_rows": null
+      },
+      "qualification_data_status": "NOT_EVALUATED",
+      "qualified_opportunities": 0,
+      "qualified_setups": 0,
+      "qualified_strategy_votes": 0,
+      "scanner_hits": 0,
+      "signals": 0,
+      "strategy_rejected": 0,
+      "top_execution": 0,
+      "universe": 0
+    },
+    "model_account": {
+      "account_return_pct": null,
+      "account_status": "PASS",
+      "capital_basis_status": "FUNDING_LEDGER_UNVERIFIED",
+      "cash": 11826652.2,
+      "historical_review_open_positions": 0,
+      "inferred_net_funding": 12000000.0,
+      "mark_asof": "2026-12-10T09:42:26.581776+08:00",
+      "market_value": 0,
+      "net_asset_value": 11826652.2,
+      "position_count": 0,
+      "position_rules": "EXISTING_BROKER_UNCHANGED",
+      "positions": [],
+      "priced_positions": 0,
+      "real_positions_read": false,
+      "realized_pnl_all_books": -173347.8,
+      "scope": "MODEL_ACCOUNT_ONLY",
+      "total_pnl_all_books": -173347.8,
+      "unique_held_symbols": 0,
+      "unrealized_pnl": 0,
+      "verified_strategy_closed_count": 104,
+      "verified_strategy_realized_pnl": -132685.41
+    },
+    "model_fill_count": 0,
+    "model_position_count": 0,
+    "opportunity_observations": [],
+    "real_positions_read": false,
+    "reconciliation": {
+      "counts": {
+        "BUY_EVENT_COUNT": 212,
+        "CLOSED_POSITION_COUNT": 212,
+        "EXIT_EVENT_COUNT": 212,
+        "MODEL_POSITION_CREATED_COUNT": 212,
+        "OPEN_MODEL_POSITION_COUNT": 0,
+        "RENDERER_POSITION_COUNT": 0
+      },
+      "errors": [],
+      "real_positions_read": false,
+      "slot_buy_count": 0,
+      "slot_sell_count": 0,
+      "sources": [
+        {
+          "path": "/Users/yangxin/Library/Application Support/YangTradingRuntime/runtime_data/signal_engine/A/signal_event.jsonl",
+          "sha256": "0e22dad4c3cfc86efc55394306664b7ab4a0b93a9c436a7171dfe418749f1452"
+        },
+        {
+          "path": "/Users/yangxin/Library/Application Support/YangTradingRuntime/runtime_data/signal_engine/A/model_portfolio/paper_broker.json",
+          "sha256": "1ff76e398f114bee7d71607a1bd50349c7ca53fda97ac1614911312a3b9347c1"
+        },
+        {
+          "path": "/Users/yangxin/Library/Application Support/YangTradingRuntime/runtime_data/signal_engine/B/signal_event.jsonl",
+          "sha256": "17bf84b111bd4fba82ec47662f526689304ef2c5f9269536c6544f715d52fa8e"
+        },
+        {
+          "path": "/Users/yangxin/Library/Application Support/YangTradingRuntime/runtime_data/signal_engine/B/model_portfolio/paper_broker.json",
+          "sha256": "5e25bb67d7a14b1703a8a10514514fa5bc2a8d1d2b264f6f824e97c861ee7d1e"
+        },
+        {
+          "path": "/Users/yangxin/Library/Application Support/YangTradingRuntime/runtime_data/signal_engine/B/fill_imports.jsonl",
+          "sha256": "120022ae3556f456fe85cd960ada921587357c4851de045f85ed00fe510353a3"
+        }
+      ],
+      "status": "PASS"
+    },
+    "render_lines": [
+      "> 模型账户（PaperBroker 模拟）｜以下为模拟状态与模拟成交，非实盘指令，不构成买卖建议。  ",
+      "## Trading Desk · 交易盯盘",
+      "2026-12-10　09:35 ｜ 模型账户  ",
+      "",
+      "**当前状态｜继续观察 · 主线条件尚未确认**  ",
+      "漏斗｜扫描 0 → 合格 0 → 确认 0 → 可执行 0 → 成交 0  ",
+      "",
+      "---",
+      "",
+      "市场：**等待主线确认**  ",
+      "主线 Top 3｜资料待核验  ",
+      "",
+      "今日5只：**早盘锁定 · 持续跟踪**  ",
+      "",
+      "冻结名单不完整，正在核验。  ",
+      "",
+      "盘中新机会：**先看状态，再看价位**  ",
+      "",
+      "当前没有仍有效的盘中新机会。  ",
+      "",
+      "---",
+      "",
+      "模型账户：**持有 0只 / 0笔｜新买 0｜止盈 0｜止损 0**  ",
+      "可用现金 **11,826,652.20 元**　持仓市值 0.00 元  ",
+      "账户账面已实现 **-173,347.80 元**　持仓浮盈亏 **0.00 元**  ",
+      "账户合计盈亏 **-173,347.80 元**（账面口径，包含待复核历史交易）  ",
+      "账户收益率：本金流水未完整核验，暂不显示。  ",
+      "估值时点：2026-12-10 09:42:26；浮盈亏已扣买入费用，未扣未来卖出费用。  ",
+      "已核验战法样本：104笔已结束，净损益 -132,685.41 元；此数不代表整个账户收益。  ",
+      "",
+      "系统健康：**降级 · 部分数据或投递待核验**  "
+    ],
+    "signal_contract": "FAIL",
+    "signals": [],
+    "status": "JOB_PARTIAL",
+    "supervisor": {
+      "a_track": "DATA_GAP",
+      "attempts": 1,
+      "auto_pause": false,
+      "b_track": "JOB_FAILED",
+      "checked_at": "2026-12-10T09:42:26.581776+08:00",
+      "checks": {
+        "AGENT_HEARTBEAT": "STALE",
+        "DB": "PASS",
+        "HISTORICAL_40D": "DATA_GAP",
+        "HITHINK": "UNVERIFIED",
+        "MAINLINE": "DATA_GAP",
+        "MODEL_POSITION_FUNNEL": "PASS",
+        "OPPORTUNITY_RECONCILIATION": "PASS",
+        "PUBLISHER": "PENDING",
+        "SCANNER": "UNVERIFIED",
+        "SCHEDULER": "STALE",
+        "SIGNAL_CONTINUITY": "DATA_GAP",
+        "USER_OUTPUT": "PASS"
+      },
+      "day": "2026-12-10",
+      "health_checked_at": "2026-12-10T11:03:41.930622+08:00",
+      "historical_days": 38,
+      "hithink_coverage": {
+        "expected": 0,
+        "ratio": null,
+        "status": "UNVERIFIED",
+        "valid": 0
+      },
+      "master": "TRADING_DESK_MASTER",
+      "missing_historical_days": [
+        "2026-11-17",
+        "2026-11-18"
+      ],
+      "real_positions_read": false,
+      "reconciliation": {
+        "counts": {
+          "BUY_EVENT_COUNT": 212,
+          "CLOSED_POSITION_COUNT": 212,
+          "EXIT_EVENT_COUNT": 212,
+          "MODEL_POSITION_CREATED_COUNT": 212,
+          "OPEN_MODEL_POSITION_COUNT": 0,
+          "RENDERER_POSITION_COUNT": 0
+        },
+        "errors": [],
+        "real_positions_read": false,
+        "slot_buy_count": 0,
+        "slot_sell_count": 0,
+        "sources": [
+          {
+            "path": "/Users/yangxin/Library/Application Support/YangTradingRuntime/runtime_data/signal_engine/A/signal_event.jsonl",
+            "sha256": "0e22dad4c3cfc86efc55394306664b7ab4a0b93a9c436a7171dfe418749f1452"
+          },
+          {
+            "path": "/Users/yangxin/Library/Application Support/YangTradingRuntime/runtime_data/signal_engine/A/model_portfolio/paper_broker.json",
+            "sha256": "1ff76e398f114bee7d71607a1bd50349c7ca53fda97ac1614911312a3b9347c1"
+          },
+          {
+            "path": "/Users/yangxin/Library/Application Support/YangTradingRuntime/runtime_data/signal_engine/B/signal_event.jsonl",
+            "sha256": "17bf84b111bd4fba82ec47662f526689304ef2c5f9269536c6544f715d52fa8e"
+          },
+          {
+            "path": "/Users/yangxin/Library/Application Support/YangTradingRuntime/runtime_data/signal_engine/B/model_portfolio/paper_broker.json",
+            "sha256": "5e25bb67d7a14b1703a8a10514514fa5bc2a8d1d2b264f6f824e97c861ee7d1e"
+          },
+          {
+            "path": "/Users/yangxin/Library/Application Support/YangTradingRuntime/runtime_data/signal_engine/B/fill_imports.jsonl",
+            "sha256": "120022ae3556f456fe85cd960ada921587357c4851de045f85ed00fe510353a3"
+          }
+        ],
+        "status": "PASS"
+      },
+      "retry_required": false,
+      "slot": "09:35",
+      "status": "DEGRADED",
+      "user_output_audit": {
+        "errors": [],
+        "facts_modified": false,
+        "scope": "CARD_ACCOUNT_AND_USER_CONTRACT",
+        "status": "PASS"
+      }
+    },
+    "user_visible": false
+  },
+  "signal_count": 0,
+  "signal_status": "NO_VALID_SIGNAL",
+  "signals": [],
+  "slot": "09:35",
+  "slot_id": "09:35",
+  "trade_date": "2026-12-10",
+  "trading_day_id": "CN_A_20261210"
+}
