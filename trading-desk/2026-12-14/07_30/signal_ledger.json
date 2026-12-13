@@ -1,0 +1,370 @@
+{
+  "trading_day_id": "CN_A_20261214",
+  "schema_version": 1,
+  "trade_date": "2026-12-14",
+  "slot_id": "07:30",
+  "created_at": "2026-12-14T07:30:18.422104+08:00",
+  "append_only": true,
+  "immutable_signal_ids": true,
+  "signals": [
+    {
+      "signal_id": "sig_a6de039b2ad61d568a1a0f2f",
+      "candidate_id": "2026-12-14:01:002685",
+      "trade_date": "2026-12-14",
+      "created_at": "2026-12-14T07:30:18.422104+08:00",
+      "code": "002685",
+      "symbol": "002685",
+      "name": "华东重机",
+      "strategy": "首阴",
+      "trigger_range": {
+        "low": 10.29,
+        "high": 10.44,
+        "reference_price": 10.29
+      },
+      "trigger_low": 10.29,
+      "trigger_high": 10.44,
+      "trigger": 10.29,
+      "execution_zone": [
+        10.29,
+        10.44
+      ],
+      "confirm_conditions": {
+        "type": "PRICE_IN_ZONE_AND_MARKET_GATE"
+      },
+      "risk_level": "UNASSESSED",
+      "risk_price": 7.99,
+      "rank_0730": 1,
+      "top2_fixed": true,
+      "buy_condition": {
+        "type": "PRICE_IN_ZONE",
+        "low": 10.29,
+        "high": 10.44
+      },
+      "tp1": 10.8,
+      "tp2": 11.32,
+      "stop": 7.99,
+      "time_stop": "2026-12-14T14:50:00+08:00",
+      "baseline": 9.35,
+      "limit_up": 10.29,
+      "mainline_hypothesis": null,
+      "status": "WATCH",
+      "last_transition": "2026-12-14T07:30:18.422104+08:00",
+      "last_update": "2026-12-14T07:30:18.422104+08:00",
+      "source_timestamp": "2026-12-14T07:30:12+08:00",
+      "source_scan_priority": 84.9324438,
+      "source_score": null,
+      "source_score_deprecated": "renamed_to_scan_priority_20261014; it is tactics*20 + turnover, not an edge estimate",
+      "source_tactics": [
+        "首阴",
+        "弱转强/反包",
+        "容量中军",
+        "趋势突破"
+      ],
+      "sector_symbols": [
+        "881268.TI"
+      ],
+      "sector_membership_observed_at": "2026-12-14T06:45:05.707779+08:00",
+      "benchmark_symbol": "000001.SH",
+      "baseline_basis": "CANDIDATE_DAY_CLOSE_REQUIRED",
+      "trading_date": "2026-12-14",
+      "setup_type": "首阴",
+      "confirm_condition": {
+        "type": "PRICE_IN_ZONE_AND_MARKET_GATE"
+      },
+      "strategy_id": "dragon_first_yin",
+      "strategy_family": "龙头首阴",
+      "strategy_version": "v1.0.2-20260930",
+      "experiment_id": "forward-paper:d663bc2",
+      "code_sha256": "3ef3e250bd75b5fb7f2ee1c0982126f0ec351731d9bc05be23b47ac0b525d0cc",
+      "input_sha256": "9e43752c9e3856d75f0a4957e51d5a1b29f51a93eec49442e46d508eae367049",
+      "funding_basis": "funding-sha256:1541884d3381af7346c203b48db89d4f3fba170bf24ec2303aced34d57a401e1"
+    },
+    {
+      "signal_id": "sig_8630cabb52170c139091f439",
+      "candidate_id": "2026-12-14:02:600410",
+      "trade_date": "2026-12-14",
+      "created_at": "2026-12-14T07:30:18.422104+08:00",
+      "code": "600410",
+      "symbol": "600410",
+      "name": "华胜天成",
+      "strategy": "容量中军",
+      "trigger_range": {
+        "low": 30.11,
+        "high": 30.56,
+        "reference_price": 30.11
+      },
+      "trigger_low": 30.11,
+      "trigger_high": 30.56,
+      "trigger": 30.11,
+      "execution_zone": [
+        30.11,
+        30.56
+      ],
+      "confirm_conditions": {
+        "type": "PRICE_IN_ZONE_AND_MARKET_GATE"
+      },
+      "risk_level": "UNASSESSED",
+      "risk_price": 21.85,
+      "rank_0730": 2,
+      "top2_fixed": true,
+      "buy_condition": {
+        "type": "PRICE_IN_ZONE",
+        "low": 30.11,
+        "high": 30.56
+      },
+      "tp1": 31.62,
+      "tp2": 33.12,
+      "stop": 21.85,
+      "time_stop": "2026-12-14T14:50:00+08:00",
+      "baseline": 27.83,
+      "limit_up": 30.61,
+      "mainline_hypothesis": null,
+      "status": "WATCH",
+      "last_transition": "2026-12-14T07:30:18.422104+08:00",
+      "last_update": "2026-12-14T07:30:18.422104+08:00",
+      "source_timestamp": "2026-12-14T07:30:12+08:00",
+      "source_scan_priority": 53.2247775,
+      "source_score": null,
+      "source_score_deprecated": "renamed_to_scan_priority_20261014; it is tactics*20 + turnover, not an edge estimate",
+      "source_tactics": [
+        "容量中军",
+        "趋势突破"
+      ],
+      "sector_symbols": [
+        "881271.TI"
+      ],
+      "sector_membership_observed_at": "2026-12-14T06:45:05.707779+08:00",
+      "benchmark_symbol": "000001.SH",
+      "baseline_basis": "CANDIDATE_DAY_CLOSE_REQUIRED",
+      "trading_date": "2026-12-14",
+      "setup_type": "容量中军",
+      "confirm_condition": {
+        "type": "PRICE_IN_ZONE_AND_MARKET_GATE"
+      },
+      "strategy_id": "capacity_core",
+      "strategy_family": "容量中军",
+      "strategy_version": "v1.0.0-20260917",
+      "experiment_id": "forward-paper:d663bc2",
+      "code_sha256": "3ef3e250bd75b5fb7f2ee1c0982126f0ec351731d9bc05be23b47ac0b525d0cc",
+      "input_sha256": "9e43752c9e3856d75f0a4957e51d5a1b29f51a93eec49442e46d508eae367049",
+      "funding_basis": "funding-sha256:1541884d3381af7346c203b48db89d4f3fba170bf24ec2303aced34d57a401e1"
+    },
+    {
+      "signal_id": "sig_b494ad97dbf76d7834b5f6b1",
+      "candidate_id": "2026-12-14:03:000158",
+      "trade_date": "2026-12-14",
+      "created_at": "2026-12-14T07:30:18.422104+08:00",
+      "code": "000158",
+      "symbol": "000158",
+      "name": "常山北明",
+      "strategy": "容量中军",
+      "trigger_range": {
+        "low": 26.96,
+        "high": 27.36,
+        "reference_price": 26.96
+      },
+      "trigger_low": 26.96,
+      "trigger_high": 27.36,
+      "trigger": 26.96,
+      "execution_zone": [
+        26.96,
+        27.36
+      ],
+      "confirm_conditions": {
+        "type": "PRICE_IN_ZONE_AND_MARKET_GATE"
+      },
+      "risk_level": "UNASSESSED",
+      "risk_price": 17.78,
+      "rank_0730": 3,
+      "top2_fixed": false,
+      "buy_condition": {
+        "type": "PRICE_IN_ZONE",
+        "low": 26.96,
+        "high": 27.36
+      },
+      "tp1": 28.31,
+      "tp2": 29.66,
+      "stop": 17.78,
+      "time_stop": "2026-12-14T14:50:00+08:00",
+      "baseline": 25.4,
+      "limit_up": 27.94,
+      "mainline_hypothesis": null,
+      "status": "WATCH",
+      "last_transition": "2026-12-14T07:30:18.422104+08:00",
+      "last_update": "2026-12-14T07:30:18.422104+08:00",
+      "source_timestamp": "2026-12-14T07:30:12+08:00",
+      "source_scan_priority": 52.4348633,
+      "source_score": null,
+      "source_score_deprecated": "renamed_to_scan_priority_20261014; it is tactics*20 + turnover, not an edge estimate",
+      "source_tactics": [
+        "容量中军",
+        "趋势突破"
+      ],
+      "sector_symbols": [
+        "881271.TI"
+      ],
+      "sector_membership_observed_at": "2026-12-14T06:45:05.707779+08:00",
+      "benchmark_symbol": "000001.SH",
+      "baseline_basis": "CANDIDATE_DAY_CLOSE_REQUIRED",
+      "trading_date": "2026-12-14",
+      "setup_type": "容量中军",
+      "confirm_condition": {
+        "type": "PRICE_IN_ZONE_AND_MARKET_GATE"
+      },
+      "strategy_id": "capacity_core",
+      "strategy_family": "容量中军",
+      "strategy_version": "v1.0.0-20260917",
+      "experiment_id": "forward-paper:d663bc2",
+      "code_sha256": "3ef3e250bd75b5fb7f2ee1c0982126f0ec351731d9bc05be23b47ac0b525d0cc",
+      "input_sha256": "9e43752c9e3856d75f0a4957e51d5a1b29f51a93eec49442e46d508eae367049",
+      "funding_basis": "funding-sha256:1541884d3381af7346c203b48db89d4f3fba170bf24ec2303aced34d57a401e1"
+    },
+    {
+      "signal_id": "sig_e1d280c5e785b83559d3aa3c",
+      "candidate_id": "2026-12-14:04:688256",
+      "trade_date": "2026-12-14",
+      "created_at": "2026-12-14T07:30:18.422104+08:00",
+      "code": "688256",
+      "symbol": "688256",
+      "name": "寒武纪",
+      "strategy": "容量中军",
+      "trigger_range": {
+        "low": 1149.8,
+        "high": 1167.05,
+        "reference_price": 1149.8
+      },
+      "trigger_low": 1149.8,
+      "trigger_high": 1167.05,
+      "trigger": 1149.8,
+      "execution_zone": [
+        1149.8,
+        1167.05
+      ],
+      "confirm_conditions": {
+        "type": "PRICE_IN_ZONE_AND_MARKET_GATE"
+      },
+      "risk_level": "UNASSESSED",
+      "risk_price": 993.65,
+      "rank_0730": 4,
+      "top2_fixed": false,
+      "buy_condition": {
+        "type": "PRICE_IN_ZONE",
+        "low": 1149.8,
+        "high": 1167.05
+      },
+      "tp1": 1207.29,
+      "tp2": 1264.78,
+      "stop": 993.65,
+      "time_stop": "2026-12-14T14:50:00+08:00",
+      "baseline": 1019.39,
+      "limit_up": 1223.27,
+      "mainline_hypothesis": null,
+      "status": "WATCH",
+      "last_transition": "2026-12-14T07:30:18.422104+08:00",
+      "last_update": "2026-12-14T07:30:18.422104+08:00",
+      "source_timestamp": "2026-12-14T07:30:12+08:00",
+      "source_scan_priority": 50.8077597,
+      "source_score": null,
+      "source_score_deprecated": "renamed_to_scan_priority_20261014; it is tactics*20 + turnover, not an edge estimate",
+      "source_tactics": [
+        "容量中军",
+        "趋势突破"
+      ],
+      "sector_symbols": [
+        "881121.TI",
+        "884287.TI"
+      ],
+      "sector_membership_observed_at": "2026-12-14T06:45:05.707779+08:00",
+      "benchmark_symbol": "000001.SH",
+      "baseline_basis": "CANDIDATE_DAY_CLOSE_REQUIRED",
+      "trading_date": "2026-12-14",
+      "setup_type": "容量中军",
+      "confirm_condition": {
+        "type": "PRICE_IN_ZONE_AND_MARKET_GATE"
+      },
+      "strategy_id": "capacity_core",
+      "strategy_family": "容量中军",
+      "strategy_version": "v1.0.0-20260917",
+      "experiment_id": "forward-paper:d663bc2",
+      "code_sha256": "3ef3e250bd75b5fb7f2ee1c0982126f0ec351731d9bc05be23b47ac0b525d0cc",
+      "input_sha256": "9e43752c9e3856d75f0a4957e51d5a1b29f51a93eec49442e46d508eae367049",
+      "funding_basis": "funding-sha256:1541884d3381af7346c203b48db89d4f3fba170bf24ec2303aced34d57a401e1"
+    },
+    {
+      "signal_id": "sig_37fc4f0836470356c690cca4",
+      "candidate_id": "2026-12-14:05:600519",
+      "trade_date": "2026-12-14",
+      "created_at": "2026-12-14T07:30:18.422104+08:00",
+      "code": "600519",
+      "symbol": "600519",
+      "name": "贵州茅台",
+      "strategy": "容量中军",
+      "trigger_range": {
+        "low": 1550.0,
+        "high": 1573.25,
+        "reference_price": 1550.0
+      },
+      "trigger_low": 1550.0,
+      "trigger_high": 1573.25,
+      "trigger": 1550.0,
+      "execution_zone": [
+        1550.0,
+        1573.25
+      ],
+      "confirm_conditions": {
+        "type": "PRICE_IN_ZONE_AND_MARKET_GATE"
+      },
+      "risk_level": "UNASSESSED",
+      "risk_price": 1472.5,
+      "rank_0730": 5,
+      "top2_fixed": false,
+      "buy_condition": {
+        "type": "PRICE_IN_ZONE",
+        "low": 1550.0,
+        "high": 1573.25
+      },
+      "tp1": 1627.5,
+      "tp2": 1705.0,
+      "stop": 1472.5,
+      "time_stop": "2026-12-14T14:50:00+08:00",
+      "baseline": 1525.52,
+      "limit_up": 1678.07,
+      "mainline_hypothesis": null,
+      "status": "WATCH",
+      "last_transition": "2026-12-14T07:30:18.422104+08:00",
+      "last_update": "2026-12-14T07:30:18.422104+08:00",
+      "source_timestamp": "2026-12-14T07:30:12+08:00",
+      "source_scan_priority": 47.631113400000004,
+      "source_score": null,
+      "source_score_deprecated": "renamed_to_scan_priority_20261014; it is tactics*20 + turnover, not an edge estimate",
+      "source_tactics": [
+        "容量中军",
+        "趋势突破"
+      ],
+      "sector_symbols": [
+        "881273.TI"
+      ],
+      "sector_membership_observed_at": "2026-12-14T06:45:05.707779+08:00",
+      "benchmark_symbol": "000001.SH",
+      "baseline_basis": "CANDIDATE_DAY_CLOSE_REQUIRED",
+      "trading_date": "2026-12-14",
+      "setup_type": "容量中军",
+      "confirm_condition": {
+        "type": "PRICE_IN_ZONE_AND_MARKET_GATE"
+      },
+      "strategy_id": "capacity_core",
+      "strategy_family": "容量中军",
+      "strategy_version": "v1.0.0-20260917",
+      "experiment_id": "forward-paper:d663bc2",
+      "code_sha256": "3ef3e250bd75b5fb7f2ee1c0982126f0ec351731d9bc05be23b47ac0b525d0cc",
+      "input_sha256": "9e43752c9e3856d75f0a4957e51d5a1b29f51a93eec49442e46d508eae367049",
+      "funding_basis": "funding-sha256:1541884d3381af7346c203b48db89d4f3fba170bf24ec2303aced34d57a401e1"
+    }
+  ],
+  "top2_signal_ids": [
+    "sig_a6de039b2ad61d568a1a0f2f",
+    "sig_8630cabb52170c139091f439"
+  ],
+  "snapshot_hash": "94844d007a24151a351e83914d94f26d68ce6367511f73dabfb39fd1e2dc0ac6",
+  "lifecycle_events": []
+}

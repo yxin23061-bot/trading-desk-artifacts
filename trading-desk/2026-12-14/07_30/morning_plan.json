@@ -1,0 +1,70 @@
+{
+  "trading_day_id": "CN_A_20261214",
+  "schema_version": 1,
+  "trade_date": "2026-12-14",
+  "slot_id": "07:30",
+  "created_at": "2026-12-14T07:30:18.422104+08:00",
+  "strategy_engine": "runtime.production_strategy.ProductionStrategyPipeline",
+  "source_status": "OK",
+  "market_gate": {
+    "state": "YELLOW",
+    "reason": "promotion_rate<30%；退潮/分歧只允许修复承接类战法",
+    "data_gap": false,
+    "gate_version": "MARKET_GATE_V2_YELLOW_20260917",
+    "allowed_strategies": [
+      "容量中军",
+      "弱转强/反包",
+      "首阴"
+    ]
+  },
+  "candidate_count": 5,
+  "insufficient_reason": null,
+  "top2_signal_ids": [
+    "sig_a6de039b2ad61d568a1a0f2f",
+    "sig_8630cabb52170c139091f439"
+  ],
+  "snapshot_hash": "94844d007a24151a351e83914d94f26d68ce6367511f73dabfb39fd1e2dc0ac6",
+  "engine_input_ref": {
+    "schema": "ENGINE_INPUT_V1",
+    "observed_at": "2026-12-14T07:30:15.035323+08:00",
+    "slot": "07:30",
+    "provider_evidence": {
+      "provider": "hithink_financial_api",
+      "endpoint": "/api/a-share/prices/snapshot",
+      "request_id": "0425d9f67c0c40bf9bf851ebb2d1f3df",
+      "http_status": 200,
+      "authenticated": true,
+      "credential_exposed": false,
+      "ingest_ts": "2026-12-14T07:30:03.937693+08:00"
+    },
+    "parts": {
+      "snapshot": {
+        "path": "replay_inputs/objects/a7f96649c07177aef40c873bb9929bc9c92ca09c3c653358db489261d5ea2dbd.json",
+        "sha256": "a7f96649c07177aef40c873bb9929bc9c92ca09c3c653358db489261d5ea2dbd",
+        "size": 8641002
+      },
+      "history": {
+        "path": "replay_inputs/objects/5a8bf2af3c94468bdc78e8fa9d0cda1df3156533e407d242c8ab60681f370046.json",
+        "sha256": "5a8bf2af3c94468bdc78e8fa9d0cda1df3156533e407d242c8ab60681f370046",
+        "size": 60663894
+      },
+      "special": {
+        "path": "replay_inputs/objects/e04e5870c94ff962c15ad7b034e97ee21973fb969ae07dc126fd37b4a04b6cf7.json",
+        "sha256": "e04e5870c94ff962c15ad7b034e97ee21973fb969ae07dc126fd37b4a04b6cf7",
+        "size": 339735
+      },
+      "mapping": {
+        "path": "replay_inputs/objects/554f3099573a53ae85e48d5429ccd1f01be7d2a67d04ada36ead181536dc30b8.json",
+        "sha256": "554f3099573a53ae85e48d5429ccd1f01be7d2a67d04ada36ead181536dc30b8",
+        "size": 3881249
+      },
+      "previous_mainline": {
+        "path": "replay_inputs/objects/0eb256dad9ecf61cedac3d6fb0069d0153b92ff95fb99906bd87fee9a6fc19b3.json",
+        "sha256": "0eb256dad9ecf61cedac3d6fb0069d0153b92ff95fb99906bd87fee9a6fc19b3",
+        "size": 842194
+      }
+    },
+    "captured_before_strategy": true,
+    "reconstructed_from_artifact": false
+  }
+}
