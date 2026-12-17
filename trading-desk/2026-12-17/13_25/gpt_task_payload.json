@@ -1,0 +1,901 @@
+{
+  "NO_POSTHOC_RECONSTRUCTION": true,
+  "NO_WEB_SEARCH_FOR_TRADING_DATA": true,
+  "SOURCE_OF_TRUTH": "PRODUCTION_ARTIFACT_ONLY",
+  "artifact_component_hashes": {
+    "market_snapshot.json": "4b4c0b6e6b7367d4d8ac949d2676818758abd528a9c03e976193d73e0b5b4d1f",
+    "signal_output.json": "9d936c492f6911fe3791bc53ac6b70ac8fb5eb9b24e4aa8f754d161327b87eb9",
+    "task_status.json": "23942696d71ed18fb8ff6e6f5dd6483126d9834bd69a8145581459dce12456a1"
+  },
+  "artifact_hash": "6d9e80417619dceeb7614e119269d9ebfca366e2e2b1f3a904f31b3f8069ba58",
+  "artifact_id": "2026-12-17:13:25:6d9e80417619dcee",
+  "artifact_path": "trading-desk/2026-12-17/13_25/gpt_task_payload.json",
+  "data_status": "DATA_OK",
+  "dynamic_evaluation_scope": "EVALUATED_SETUPS_ONLY",
+  "dynamic_signal_status": "DYNAMIC_SIGNAL_NONE",
+  "funnel": {
+    "admission_mode": "DISCOVERY",
+    "admission_status": "AUDITED",
+    "buy_event_count": 0,
+    "confirmed_signals": 0,
+    "data_insufficient": 0,
+    "executable_signals": 0,
+    "execution_rejection_counts": {},
+    "existing_signals": 0,
+    "exit_event_count": 0,
+    "model_fills": 0,
+    "not_evaluated_candidates": 0,
+    "observed_new_signals": 0,
+    "opportunity_reconciliation": {
+      "accounted_candidates": 725,
+      "first_rejection_counts": {
+        "MARKET_GATE_BLOCKED": 725
+      },
+      "not_evaluated_candidates": 0,
+      "not_evaluated_reason_counts": {},
+      "outcomes": {
+        "STRATEGY_REJECTED": 725
+      },
+      "scanner_hits": 725,
+      "status": "PASS",
+      "unique_opportunities": 725,
+      "unique_scanner_candidates": 725
+    },
+    "qualification_coverage": {
+      "determined": 5383,
+      "meets_minimum": true,
+      "minimum": 0.95,
+      "missing": 1,
+      "outside_mainline": 4549,
+      "ratio": 0.99981426448737,
+      "scope": "ORIGINAL_SCANNER_CANDIDATE_STOCKS",
+      "source": "HITHINK_CURRENT_INDEX_MEMBERSHIP_V1",
+      "total": 5384
+    },
+    "qualification_data_status": "COMPLETE_FOR_EVALUATED_SETUPS",
+    "qualified_opportunities": 0,
+    "qualified_setups": 0,
+    "qualified_strategy_votes": 0,
+    "scanner_hits": 725,
+    "signals": 0,
+    "strategy_rejected": 1267,
+    "top_execution": 0,
+    "universe": 5392
+  },
+  "generated_at": "2026-12-17T13:25:38.933002+08:00",
+  "manifest_status": "LOCAL_ARTIFACT_READBACK_PASS",
+  "model_account": {
+    "account_return_pct": null,
+    "account_status": "PASS",
+    "capital_basis_status": "FUNDING_LEDGER_UNVERIFIED",
+    "cash": 11826652.2,
+    "historical_review_open_positions": 0,
+    "inferred_net_funding": 12000000.0,
+    "mark_asof": "2026-12-17T13:25:38.933002+08:00",
+    "market_value": 0,
+    "net_asset_value": 11826652.2,
+    "position_count": 0,
+    "position_rules": "EXISTING_BROKER_UNCHANGED",
+    "positions": [],
+    "priced_positions": 0,
+    "real_positions_read": false,
+    "realized_pnl_all_books": -173347.8,
+    "scope": "MODEL_ACCOUNT_ONLY",
+    "total_pnl_all_books": -173347.8,
+    "unique_held_symbols": 0,
+    "unrealized_pnl": 0,
+    "verified_strategy_closed_count": 104,
+    "verified_strategy_realized_pnl": -132685.41
+  },
+  "production_ready": false,
+  "provider": "HiThink",
+  "qualification_data_status": "COMPLETE_FOR_EVALUATED_SETUPS",
+  "reconciliation": {
+    "counts": {
+      "BUY_EVENT_COUNT": 212,
+      "CLOSED_POSITION_COUNT": 212,
+      "EXIT_EVENT_COUNT": 212,
+      "MODEL_POSITION_CREATED_COUNT": 212,
+      "OPEN_MODEL_POSITION_COUNT": 0,
+      "RENDERER_POSITION_COUNT": 0
+    },
+    "errors": [],
+    "real_positions_read": false,
+    "slot_buy_count": 0,
+    "slot_sell_count": 0,
+    "sources": [
+      {
+        "path": "/Users/yangxin/Library/Application Support/YangTradingRuntime/runtime_data/signal_engine/A/signal_event.jsonl",
+        "sha256": "e53e1302cf9a1b4f783bd7dc888d86a1d54ee1758e14899398a3150497c9f3d2"
+      },
+      {
+        "path": "/Users/yangxin/Library/Application Support/YangTradingRuntime/runtime_data/signal_engine/A/model_portfolio/paper_broker.json",
+        "sha256": "1d83074e973b70271fab6bbb67f92bd3c8aba002e79c8969dce447d9c18b0cd0"
+      },
+      {
+        "path": "/Users/yangxin/Library/Application Support/YangTradingRuntime/runtime_data/signal_engine/B/signal_event.jsonl",
+        "sha256": "621600f23b06d6165459dc6bf075c94034008b032ff599b3ccddd95cd8a95303"
+      },
+      {
+        "path": "/Users/yangxin/Library/Application Support/YangTradingRuntime/runtime_data/signal_engine/B/model_portfolio/paper_broker.json",
+        "sha256": "1664c4a32aa07bec1a7ee00d93638bf71810df8b94b83ce126c18333d5df0ea3"
+      },
+      {
+        "path": "/Users/yangxin/Library/Application Support/YangTradingRuntime/runtime_data/signal_engine/B/fill_imports.jsonl",
+        "sha256": "120022ae3556f456fe85cd960ada921587357c4851de045f85ed00fe510353a3"
+      }
+    ],
+    "status": "PASS"
+  },
+  "render_lines": [
+    "> 模型账户（PaperBroker 模拟）｜以下为模拟状态与模拟成交，非实盘指令，不构成买卖建议。  ",
+    "## Trading Desk · 交易盯盘",
+    "2026-12-17　13:25 ｜ 模型账户  ",
+    "",
+    "**当前状态｜不新增 · 优先跟踪已有持仓风险**  ",
+    "漏斗｜扫描 0 → 合格 0 → 确认 0 → 可执行 0 → 成交 0  ",
+    "",
+    "---",
+    "",
+    "市场：**禁止新增**  ",
+    "主线 Top 3｜**5G** · **消费电子概念** · **通信设备**  ",
+    "",
+    "今日5只：**早盘锁定 · 持续跟踪**  ",
+    "",
+    "冻结名单不完整，正在核验。  ",
+    "",
+    "盘中新机会：**先看状态，再看价位**  ",
+    "",
+    "当前没有仍有效的盘中新机会。  ",
+    "",
+    "---",
+    "",
+    "模型账户：**持有 0只 / 0笔｜新买 0｜止盈 0｜止损 0**  ",
+    "可用现金 **11,826,652.20 元**　持仓市值 0.00 元  ",
+    "账户账面已实现 **-173,347.80 元**　持仓浮盈亏 **0.00 元**  ",
+    "账户合计盈亏 **-173,347.80 元**（账面口径，包含待复核历史交易）  ",
+    "账户收益率：本金流水未完整核验，暂不显示。  ",
+    "估值时点：2026-12-17 13:25:38；浮盈亏已扣买入费用，未扣未来卖出费用。  ",
+    "已核验战法样本：104笔已结束，净损益 -132,685.41 元；此数不代表整个账户收益。  ",
+    "",
+    "系统健康：**降级 · 部分数据或投递待核验**  "
+  ],
+  "schema_version": 1,
+  "signal_events": [],
+  "slot": "13:25",
+  "slot_id": "13:25",
+  "strategy_states": [],
+  "supervisor": {
+    "a_track": "DATA_GAP",
+    "attempts": 1,
+    "auto_pause": false,
+    "b_track": "OK",
+    "checked_at": "2026-12-17T13:25:38.933002+08:00",
+    "checks": {
+      "AGENT_HEARTBEAT": "PASS",
+      "DB": "PASS",
+      "HISTORICAL_40D": "DATA_GAP",
+      "HITHINK": "PASS",
+      "MAINLINE": "PASS",
+      "MODEL_POSITION_FUNNEL": "PASS",
+      "OPPORTUNITY_RECONCILIATION": "PASS",
+      "PUBLISHER": "PENDING",
+      "SCANNER": "PASS",
+      "SCHEDULER": "PASS",
+      "SIGNAL_CONTINUITY": "DATA_GAP",
+      "USER_OUTPUT": "PASS"
+    },
+    "day": "2026-12-17",
+    "health_checked_at": "2026-12-17T13:28:01.562093+08:00",
+    "historical_days": 36,
+    "hithink_coverage": {
+      "expected": 5392,
+      "ratio": 0.9985163204747775,
+      "status": "PASS",
+      "valid": 5384
+    },
+    "master": "TRADING_DESK_MASTER",
+    "missing_historical_days": [
+      "2026-11-17",
+      "2026-11-18",
+      "2026-12-15",
+      "2026-12-16"
+    ],
+    "real_positions_read": false,
+    "reconciliation": {
+      "counts": {
+        "BUY_EVENT_COUNT": 212,
+        "CLOSED_POSITION_COUNT": 212,
+        "EXIT_EVENT_COUNT": 212,
+        "MODEL_POSITION_CREATED_COUNT": 212,
+        "OPEN_MODEL_POSITION_COUNT": 0,
+        "RENDERER_POSITION_COUNT": 0
+      },
+      "errors": [],
+      "real_positions_read": false,
+      "slot_buy_count": 0,
+      "slot_sell_count": 0,
+      "sources": [
+        {
+          "path": "/Users/yangxin/Library/Application Support/YangTradingRuntime/runtime_data/signal_engine/A/signal_event.jsonl",
+          "sha256": "e53e1302cf9a1b4f783bd7dc888d86a1d54ee1758e14899398a3150497c9f3d2"
+        },
+        {
+          "path": "/Users/yangxin/Library/Application Support/YangTradingRuntime/runtime_data/signal_engine/A/model_portfolio/paper_broker.json",
+          "sha256": "1d83074e973b70271fab6bbb67f92bd3c8aba002e79c8969dce447d9c18b0cd0"
+        },
+        {
+          "path": "/Users/yangxin/Library/Application Support/YangTradingRuntime/runtime_data/signal_engine/B/signal_event.jsonl",
+          "sha256": "621600f23b06d6165459dc6bf075c94034008b032ff599b3ccddd95cd8a95303"
+        },
+        {
+          "path": "/Users/yangxin/Library/Application Support/YangTradingRuntime/runtime_data/signal_engine/B/model_portfolio/paper_broker.json",
+          "sha256": "1664c4a32aa07bec1a7ee00d93638bf71810df8b94b83ce126c18333d5df0ea3"
+        },
+        {
+          "path": "/Users/yangxin/Library/Application Support/YangTradingRuntime/runtime_data/signal_engine/B/fill_imports.jsonl",
+          "sha256": "120022ae3556f456fe85cd960ada921587357c4851de045f85ed00fe510353a3"
+        }
+      ],
+      "status": "PASS"
+    },
+    "retry_required": false,
+    "slot": "13:25",
+    "status": "DEGRADED",
+    "user_output_audit": {
+      "errors": [],
+      "facts_modified": false,
+      "scope": "CARD_ACCOUNT_AND_USER_CONTRACT",
+      "status": "PASS"
+    }
+  },
+  "top2": [],
+  "top2_signal_ids": [],
+  "top5": [
+    {
+      "amount": 1997905700.0,
+      "assume_fill": false,
+      "baseline_basis": "CANDIDATE_DAY_CLOSE_REQUIRED",
+      "benchmark_symbol": "000001.SH",
+      "change_pct": 4.184731,
+      "code": "605488",
+      "current_price": 55.27,
+      "entry": 59.72,
+      "execution_zone": [
+        59.72,
+        60.62
+      ],
+      "high": 57.55,
+      "ingest_ts": "2026-12-17T13:25:19.902835+08:00",
+      "limit_up": 58.36,
+      "limit_up_reason_auxiliary": null,
+      "low": 52.8,
+      "ma": {
+        "MA10": 49.475,
+        "MA20": 49.958,
+        "MA5": 51.204,
+        "MA60": 42.317
+      },
+      "mainline_confirmed": true,
+      "mainline_determinable": true,
+      "name": "福莱新材",
+      "one_word_limit_up": false,
+      "open": 52.92,
+      "open_price": 52.92,
+      "prev_close": 53.05,
+      "price": 55.27,
+      "request_id": "ae7cfc2d51ce4045b159a61297df6feb",
+      "risk_price": 49.96,
+      "scan_priority": 81.9979057,
+      "scan_priority_formula": "len(tactics)*20 + min(amount/1e9, 20)",
+      "scanner_hit_id": "scan_eae9c90afdb176cb41bf231c",
+      "score": null,
+      "score_deprecated": "renamed_to_scan_priority_20261014",
+      "sector_membership_observed_at": "2026-12-17T11:29:25.460399+08:00",
+      "sector_strength": 0.9597457627118645,
+      "sector_symbols": [
+        "881265.TI",
+        "884213.TI"
+      ],
+      "security_mapping": {
+        "concept_tags": [
+          "苹果概念",
+          "机器人概念",
+          "传感器",
+          "华为概念",
+          "沪股通",
+          "消费电子概念",
+          "专精特新",
+          "人形机器人"
+        ],
+        "industry": [
+          "塑料制品",
+          "膜材料"
+        ],
+        "name": "福莱新材",
+        "sector": [
+          "塑料制品",
+          "膜材料"
+        ],
+        "symbol": "605488",
+        "theme": [
+          "苹果概念",
+          "机器人概念",
+          "传感器",
+          "华为概念",
+          "沪股通",
+          "消费电子概念",
+          "专精特新",
+          "人形机器人"
+        ]
+      },
+      "source": "hithink_financial_api",
+      "source_ts": "2026-12-17T13:25:16+08:00",
+      "stop": 49.96,
+      "strategy": "首阴",
+      "strategy_id": "dragon_first_yin",
+      "strategy_version": "v1.0.2-20260930",
+      "symbol": "605488",
+      "tactics": [
+        "首阴",
+        "弱转强/反包",
+        "容量中军",
+        "趋势突破"
+      ],
+      "theme": "消费电子概念",
+      "theme_evidence": {
+        "mainline": {
+          "advancing_count": 414,
+          "advancing_ratio": 0.7961538461538461,
+          "amount": 184037969404.4,
+          "amount_increment": 1227247710.7999878,
+          "capacity_resonance": 0.8463013527450728,
+          "component_percentiles": {
+            "amount": 0.9774011299435028,
+            "amount_increment": 0.981638418079096,
+            "capacity_resonance": 0.847457627118644,
+            "leader_strength": 0.998587570621469,
+            "limit_up_ecology": 0.9943502824858758,
+            "sector_change_pct": 0.9590395480225988
+          },
+          "declining_count": 94,
+          "expected_member_count": 522,
+          "id": "885800.TI",
+          "kind": "cn_concept",
+          "leader_strength": 33.0,
+          "limit_up_ecology": 16,
+          "member_count": 520,
+          "member_quote_coverage": 0.9961685823754789,
+          "membership_observed_at": "2026-12-17T11:20:23.612099+08:00",
+          "score": 0.9597457627118645,
+          "sector_change_pct": 1.7902966961538456,
+          "theme": "消费电子概念"
+        },
+        "observed_at": "2026-12-17T11:29:25.460399+08:00",
+        "source": "HITHINK_CURRENT_INDEX_MEMBERSHIP_V1"
+      },
+      "thscode": "605488.SH",
+      "tick_size": 0.01,
+      "timestamp": "2026-12-17T13:25:16+08:00",
+      "tp1": 62.71,
+      "tp2": 65.69,
+      "trigger": 59.72,
+      "volume": 36527564.0,
+      "volume_ratio": 0.8842
+    },
+    {
+      "amount": 1825884600.0,
+      "assume_fill": false,
+      "baseline_basis": "CANDIDATE_DAY_CLOSE_REQUIRED",
+      "benchmark_symbol": "000001.SH",
+      "change_pct": 3.350084,
+      "code": "000559",
+      "current_price": 12.34,
+      "entry": 12.46,
+      "execution_zone": [
+        12.46,
+        12.65
+      ],
+      "high": 12.59,
+      "ingest_ts": "2026-12-17T13:25:19.902835+08:00",
+      "limit_up": 13.13,
+      "limit_up_reason_auxiliary": null,
+      "low": 11.91,
+      "ma": {
+        "MA10": 10.77,
+        "MA20": 10.58,
+        "MA5": 11.214,
+        "MA60": 11.1462
+      },
+      "mainline_confirmed": false,
+      "mainline_determinable": true,
+      "name": "万向钱潮",
+      "one_word_limit_up": false,
+      "open": 11.98,
+      "open_price": 11.98,
+      "prev_close": 11.94,
+      "price": 12.34,
+      "request_id": "ae7cfc2d51ce4045b159a61297df6feb",
+      "risk_price": 10.58,
+      "scan_priority": 61.8258846,
+      "scan_priority_formula": "len(tactics)*20 + min(amount/1e9, 20)",
+      "scanner_hit_id": "scan_c89d6bcd7561d026c8d7a250",
+      "score": null,
+      "score_deprecated": "renamed_to_scan_priority_20261014",
+      "sector_membership_observed_at": "2026-12-17T11:29:25.460399+08:00",
+      "sector_strength": null,
+      "sector_symbols": [
+        "881126.TI",
+        "884290.TI"
+      ],
+      "security_mapping": {
+        "concept_tags": [
+          "新能源汽车",
+          "军工",
+          "锂电池概念",
+          "机器人概念",
+          "无人机",
+          "融资融券",
+          "小米概念",
+          "汽车电子",
+          "深股通",
+          "工业互联网",
+          "储能",
+          "固态电池",
+          "MCU芯片",
+          "绿色电力",
+          "比亚迪概念",
+          "小米汽车",
+          "低空经济",
+          "人形机器人"
+        ],
+        "industry": [
+          "汽车零部件",
+          "底盘与发动机系统"
+        ],
+        "name": "万向钱潮",
+        "sector": [
+          "汽车零部件",
+          "底盘与发动机系统"
+        ],
+        "symbol": "000559",
+        "theme": [
+          "新能源汽车",
+          "军工",
+          "锂电池概念",
+          "机器人概念",
+          "无人机",
+          "融资融券",
+          "小米概念",
+          "汽车电子",
+          "深股通",
+          "工业互联网",
+          "储能",
+          "固态电池",
+          "MCU芯片",
+          "绿色电力",
+          "比亚迪概念",
+          "小米汽车",
+          "低空经济",
+          "人形机器人"
+        ]
+      },
+      "source": "hithink_financial_api",
+      "source_ts": "2026-12-17T13:25:16+08:00",
+      "stop": 10.58,
+      "strategy": "首阴",
+      "strategy_id": "dragon_first_yin",
+      "strategy_version": "v1.0.2-20260930",
+      "symbol": "000559",
+      "tactics": [
+        "首阴",
+        "弱转强/反包",
+        "容量中军"
+      ],
+      "theme": null,
+      "theme_evidence": {
+        "display_name": "涨停原因分组强度",
+        "full_market_sector_coverage": false,
+        "join_key": "normalized_thscode_or_ticker",
+        "scope": "LIMIT_UP_REASON_GROUP_NOT_FULL_MARKET_SECTOR",
+        "source": "HITHINK_LIMIT_UP_POOL",
+        "status": "NOT_IN_SOURCE_POOL"
+      },
+      "thscode": "000559.SZ",
+      "tick_size": 0.01,
+      "timestamp": "2026-12-17T13:25:16+08:00",
+      "tp1": 13.08,
+      "tp2": 13.71,
+      "trigger": 12.46,
+      "volume": 149156000.0,
+      "volume_ratio": 1.6514
+    },
+    {
+      "amount": 1764851300.0,
+      "assume_fill": false,
+      "baseline_basis": "CANDIDATE_DAY_CLOSE_REQUIRED",
+      "benchmark_symbol": "000001.SH",
+      "change_pct": 3.399209,
+      "code": "002164",
+      "current_price": 26.16,
+      "entry": 28.7,
+      "execution_zone": [
+        28.7,
+        29.13
+      ],
+      "high": 27.69,
+      "ingest_ts": "2026-12-17T13:25:19.902835+08:00",
+      "limit_up": 27.83,
+      "limit_up_reason_auxiliary": null,
+      "low": 25.18,
+      "ma": {
+        "MA10": 25.229,
+        "MA20": 23.3675,
+        "MA5": 26.02,
+        "MA60": 18.4188
+      },
+      "mainline_confirmed": false,
+      "mainline_determinable": true,
+      "name": "宁波东力",
+      "one_word_limit_up": false,
+      "open": 25.23,
+      "open_price": 25.23,
+      "prev_close": 25.3,
+      "price": 26.16,
+      "request_id": "ae7cfc2d51ce4045b159a61297df6feb",
+      "risk_price": 23.37,
+      "scan_priority": 61.7648513,
+      "scan_priority_formula": "len(tactics)*20 + min(amount/1e9, 20)",
+      "scanner_hit_id": "scan_176b394b9fca607269bcb10f",
+      "score": null,
+      "score_deprecated": "renamed_to_scan_priority_20261014",
+      "sector_membership_observed_at": "2026-12-17T11:29:25.460399+08:00",
+      "sector_strength": null,
+      "sector_symbols": [
+        "881117.TI",
+        "884075.TI"
+      ],
+      "security_mapping": {
+        "concept_tags": [
+          "风电",
+          "机器人概念",
+          "融资融券",
+          "高铁",
+          "深股通",
+          "共同富裕示范区",
+          "减速器",
+          "人形机器人",
+          "2026中报预增"
+        ],
+        "industry": [
+          "通用设备",
+          "金属制品"
+        ],
+        "name": "宁波东力",
+        "sector": [
+          "通用设备",
+          "金属制品"
+        ],
+        "symbol": "002164",
+        "theme": [
+          "风电",
+          "机器人概念",
+          "融资融券",
+          "高铁",
+          "深股通",
+          "共同富裕示范区",
+          "减速器",
+          "人形机器人",
+          "2026中报预增"
+        ]
+      },
+      "source": "hithink_financial_api",
+      "source_ts": "2026-12-17T13:25:16+08:00",
+      "stop": 23.37,
+      "strategy": "弱转强/反包",
+      "strategy_id": "weak_to_strong_reversal",
+      "strategy_version": "v1.0.0-20260917",
+      "symbol": "002164",
+      "tactics": [
+        "弱转强/反包",
+        "容量中军",
+        "趋势突破"
+      ],
+      "theme": null,
+      "theme_evidence": {
+        "display_name": "涨停原因分组强度",
+        "full_market_sector_coverage": false,
+        "join_key": "normalized_thscode_or_ticker",
+        "scope": "LIMIT_UP_REASON_GROUP_NOT_FULL_MARKET_SECTOR",
+        "source": "HITHINK_LIMIT_UP_POOL",
+        "status": "NOT_IN_SOURCE_POOL"
+      },
+      "thscode": "002164.SZ",
+      "tick_size": 0.01,
+      "timestamp": "2026-12-17T13:25:16+08:00",
+      "tp1": 30.14,
+      "tp2": 31.57,
+      "trigger": 28.7,
+      "volume": 66759529.0,
+      "volume_ratio": 0.9564
+    },
+    {
+      "amount": 1442534400.0,
+      "assume_fill": false,
+      "baseline_basis": "CANDIDATE_DAY_CLOSE_REQUIRED",
+      "benchmark_symbol": "000001.SH",
+      "change_pct": 4.124861,
+      "code": "000721",
+      "current_price": 9.34,
+      "entry": 10.75,
+      "execution_zone": [
+        10.75,
+        10.91
+      ],
+      "high": 9.66,
+      "ingest_ts": "2026-12-17T13:25:19.902835+08:00",
+      "limit_up": 9.87,
+      "limit_up_reason_auxiliary": null,
+      "low": 8.07,
+      "ma": {
+        "MA10": 7.895,
+        "MA20": 6.6805,
+        "MA5": 9.288,
+        "MA60": 6.2543
+      },
+      "mainline_confirmed": false,
+      "mainline_determinable": true,
+      "name": "西安饮食",
+      "one_word_limit_up": false,
+      "open": 8.3,
+      "open_price": 8.3,
+      "prev_close": 8.97,
+      "price": 9.34,
+      "request_id": "ae7cfc2d51ce4045b159a61297df6feb",
+      "risk_price": 6.68,
+      "scan_priority": 61.4425344,
+      "scan_priority_formula": "len(tactics)*20 + min(amount/1e9, 20)",
+      "scanner_hit_id": "scan_7e445c302d3aabecbcda8613",
+      "score": null,
+      "score_deprecated": "renamed_to_scan_priority_20261014",
+      "sector_membership_observed_at": "2026-12-17T11:29:25.460399+08:00",
+      "sector_strength": null,
+      "sector_symbols": [
+        "881160.TI",
+        "884168.TI"
+      ],
+      "security_mapping": {
+        "concept_tags": [
+          "职业教育",
+          "深股通",
+          "独角兽概念",
+          "预制菜",
+          "国企改革",
+          "西部大开发"
+        ],
+        "industry": [
+          "旅游及酒店",
+          "餐饮"
+        ],
+        "name": "西安饮食",
+        "sector": [
+          "旅游及酒店",
+          "餐饮"
+        ],
+        "symbol": "000721",
+        "theme": [
+          "职业教育",
+          "深股通",
+          "独角兽概念",
+          "预制菜",
+          "国企改革",
+          "西部大开发"
+        ]
+      },
+      "source": "hithink_financial_api",
+      "source_ts": "2026-12-17T13:25:16+08:00",
+      "stop": 6.68,
+      "strategy": "弱转强/反包",
+      "strategy_id": "weak_to_strong_reversal",
+      "strategy_version": "v1.0.0-20260917",
+      "symbol": "000721",
+      "tactics": [
+        "弱转强/反包",
+        "容量中军",
+        "趋势突破"
+      ],
+      "theme": null,
+      "theme_evidence": {
+        "display_name": "涨停原因分组强度",
+        "full_market_sector_coverage": false,
+        "join_key": "normalized_thscode_or_ticker",
+        "scope": "LIMIT_UP_REASON_GROUP_NOT_FULL_MARKET_SECTOR",
+        "source": "HITHINK_LIMIT_UP_POOL",
+        "status": "NOT_IN_SOURCE_POOL"
+      },
+      "thscode": "000721.SZ",
+      "tick_size": 0.01,
+      "timestamp": "2026-12-17T13:25:16+08:00",
+      "tp1": 11.29,
+      "tp2": 11.83,
+      "trigger": 10.75,
+      "volume": 170321890.0,
+      "volume_ratio": 4.6334
+    },
+    {
+      "amount": 6672998300.0,
+      "assume_fill": false,
+      "baseline_basis": "CANDIDATE_DAY_CLOSE_REQUIRED",
+      "benchmark_symbol": "000001.SH",
+      "change_pct": 6.556277,
+      "code": "603893",
+      "current_price": 238.1,
+      "entry": 244.8,
+      "execution_zone": [
+        244.8,
+        248.47
+      ],
+      "high": 245.8,
+      "ingest_ts": "2026-12-17T13:25:19.902835+08:00",
+      "limit_up": 245.8,
+      "limit_up_reason_auxiliary": null,
+      "low": 226.0,
+      "ma": {
+        "MA10": 221.644,
+        "MA20": 214.777,
+        "MA5": 217.32,
+        "MA60": 206.1592
+      },
+      "mainline_confirmed": true,
+      "mainline_determinable": true,
+      "name": "瑞芯微",
+      "one_word_limit_up": false,
+      "open": 226.0,
+      "open_price": 226.0,
+      "prev_close": 223.45,
+      "price": 238.1,
+      "request_id": "ae7cfc2d51ce4045b159a61297df6feb",
+      "risk_price": 214.78,
+      "scan_priority": 46.6729983,
+      "scan_priority_formula": "len(tactics)*20 + min(amount/1e9, 20)",
+      "scanner_hit_id": "scan_dc603f4da1a5c18f3a3d4d5c",
+      "score": null,
+      "score_deprecated": "renamed_to_scan_priority_20261014",
+      "sector_membership_observed_at": "2026-12-17T11:29:25.460399+08:00",
+      "sector_strength": 0.9597457627118645,
+      "sector_symbols": [
+        "881121.TI",
+        "884287.TI"
+      ],
+      "security_mapping": {
+        "concept_tags": [
+          "海峡两岸",
+          "物联网",
+          "机器人概念",
+          "融资融券",
+          "智能家居",
+          "芯片概念",
+          "智能穿戴",
+          "福建自贸区",
+          "机器视觉",
+          "百度概念",
+          "小米概念",
+          "华为概念",
+          "沪股通",
+          "虚拟现实",
+          "腾讯概念",
+          "人工智能",
+          "智能音箱",
+          "国家大基金持股",
+          "MCU芯片",
+          "消费电子概念",
+          "电力物联网",
+          "汽车芯片",
+          "比亚迪概念",
+          "智能座舱",
+          "人形机器人",
+          "AI眼镜",
+          "中国AI50",
+          "2026中报预增",
+          "2026三季报预增"
+        ],
+        "industry": [
+          "半导体",
+          "数字芯片设计"
+        ],
+        "name": "瑞芯微",
+        "sector": [
+          "半导体",
+          "数字芯片设计"
+        ],
+        "symbol": "603893",
+        "theme": [
+          "海峡两岸",
+          "物联网",
+          "机器人概念",
+          "融资融券",
+          "智能家居",
+          "芯片概念",
+          "智能穿戴",
+          "福建自贸区",
+          "机器视觉",
+          "百度概念",
+          "小米概念",
+          "华为概念",
+          "沪股通",
+          "虚拟现实",
+          "腾讯概念",
+          "人工智能",
+          "智能音箱",
+          "国家大基金持股",
+          "MCU芯片",
+          "消费电子概念",
+          "电力物联网",
+          "汽车芯片",
+          "比亚迪概念",
+          "智能座舱",
+          "人形机器人",
+          "AI眼镜",
+          "中国AI50",
+          "2026中报预增",
+          "2026三季报预增"
+        ]
+      },
+      "source": "hithink_financial_api",
+      "source_ts": "2026-12-17T13:25:16+08:00",
+      "stop": 214.78,
+      "strategy": "容量中军",
+      "strategy_id": "capacity_core",
+      "strategy_version": "v1.0.0-20260917",
+      "symbol": "603893",
+      "tactics": [
+        "容量中军",
+        "趋势突破"
+      ],
+      "theme": "消费电子概念",
+      "theme_evidence": {
+        "mainline": {
+          "advancing_count": 414,
+          "advancing_ratio": 0.7961538461538461,
+          "amount": 184037969404.4,
+          "amount_increment": 1227247710.7999878,
+          "capacity_resonance": 0.8463013527450728,
+          "component_percentiles": {
+            "amount": 0.9774011299435028,
+            "amount_increment": 0.981638418079096,
+            "capacity_resonance": 0.847457627118644,
+            "leader_strength": 0.998587570621469,
+            "limit_up_ecology": 0.9943502824858758,
+            "sector_change_pct": 0.9590395480225988
+          },
+          "declining_count": 94,
+          "expected_member_count": 522,
+          "id": "885800.TI",
+          "kind": "cn_concept",
+          "leader_strength": 33.0,
+          "limit_up_ecology": 16,
+          "member_count": 520,
+          "member_quote_coverage": 0.9961685823754789,
+          "membership_observed_at": "2026-12-17T11:20:23.612099+08:00",
+          "score": 0.9597457627118645,
+          "sector_change_pct": 1.7902966961538456,
+          "theme": "消费电子概念"
+        },
+        "observed_at": "2026-12-17T11:29:25.460399+08:00",
+        "source": "HITHINK_CURRENT_INDEX_MEMBERSHIP_V1"
+      },
+      "thscode": "603893.SH",
+      "tick_size": 0.01,
+      "timestamp": "2026-12-17T13:25:16+08:00",
+      "tp1": 257.04,
+      "tp2": 269.28,
+      "trigger": 244.8,
+      "volume": 27705886.0,
+      "volume_ratio": 1.3831
+    }
+  ],
+  "trade_date": "2026-12-17",
+  "trading_date": "2026-12-17",
+  "trading_day_id": "CN_A_20261217",
+  "validation_status": "LIVE_VALIDATION"
+}
