@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "trade_date": "2026-12-23",
+  "slot_id": "10:25",
+  "generated_at": "2026-12-23T10:36:04.948570+08:00",
+  "source_status": "DATA_GAP",
+  "market_gate": "DATA_GAP",
+  "signal_count": 0,
+  "recovery_status": "RECOVERED_STRUCTURE",
+  "trigger_verification": "UNVERIFIED_TRIGGER",
+  "artifact_id": "2026-12-23:10:25:structure",
+  "artifact_hash": "e51e04d2addaf9048b4cc6ece29b478ca6e87a5e99be74aa14c3107380898633",
+  "manifest_status": "REMOTE_HASH_READBACK_REQUIRED",
+  "data_status": "DATA_GAP",
+  "provider": "HiThink",
+  "publish_timestamp": "2026-12-23T11:19:52.839378+08:00",
+  "files": {
+    "market_snapshot.json": {
+      "sha256": "3a7e4413f02c4ee451c36bcfba9c8fe0b8020ad5c718a553f103009affdd5ab1",
+      "size": 459
+    },
+    "task_status.json": {
+      "sha256": "1f16e2cf41da96808680b248e2463cee9ea66be6e99b08326a7e0a26f9d9c232",
+      "size": 586
+    },
+    "signal_output.json": {
+      "sha256": "9196d9587701f083e649e4fdc129489fcc6a240381df034540557d0bacfa16d4",
+      "size": 459
+    },
+    "gpt_task_payload.json": {
+      "sha256": "8605973a08d39246c686165e9247e711d32e4ac1f0918f45160efb06b127eabf",
+      "size": 948
+    }
+  }
+}
