@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "trade_date": "2026-12-28",
+  "slot_id": "07:30",
+  "recovery_status": "RECOVERED_STRUCTURE",
+  "trigger_verification": "UNVERIFIED_TRIGGER",
+  "artifact_id": "2026-12-28:07:30:structure",
+  "artifact_hash": "aaaf632feda1f7f27e0935da1fc30546d0f2a528b1e60bd930ecebc0e99c3834",
+  "manifest_status": "REMOTE_HASH_READBACK_REQUIRED",
+  "provider": "HiThink",
+  "publish_timestamp": "2026-12-28T08:28:42.705386+08:00",
+  "files": {
+    "morning_plan.json": {
+      "sha256": "5d3ee2ac658ebd464ad7a26c46ec7994e96c4285f1e54e2d8e06c78a2340f504",
+      "size": 502
+    },
+    "candidate_5.json": {
+      "sha256": "0bf00b70f454049c08d9dd9645b64e4f6a19a1d3225d72d9638f3e3b3fa687ef",
+      "size": 491
+    },
+    "signal_ledger.json": {
+      "sha256": "98bc56212a065bd90769b8b513b09202e51accc8669cc4de4f1377781f0b7c64",
+      "size": 519
+    },
+    "gpt_task_payload.json": {
+      "sha256": "b60590a0ce9e00bddd1a9d5987529615cccf970dfb82a23b160f3854d64ec65c",
+      "size": 948
+    }
+  }
+}
