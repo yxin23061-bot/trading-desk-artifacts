@@ -1,0 +1,4853 @@
+{
+  "generated_at": "2026-12-31T09:35:34.047968+08:00",
+  "intraday_tracking": {
+    "A_CHAIN": "OK",
+    "B_CHAIN": "OK",
+    "admission": {
+      "admission_mode": "LIFECYCLE_ONLY",
+      "chain": "B",
+      "count_unit": "UNIQUE_CODE_STRATEGY_SOURCE",
+      "coverage": {
+        "determined": 5382,
+        "meets_minimum": true,
+        "minimum": 0.95,
+        "missing": 2,
+        "outside_mainline": 5010,
+        "ratio": 0.99962852897474,
+        "scope": "ORIGINAL_SCANNER_CANDIDATE_STOCKS",
+        "source": "HITHINK_CURRENT_INDEX_MEMBERSHIP_V1",
+        "total": 5384
+      },
+      "independent_audit": {
+        "agent": "AuditAgent",
+        "event_count": 0,
+        "model_only": true,
+        "real_trading_enabled": false,
+        "status": "PASS"
+      },
+      "not_evaluated_candidates": [
+        {
+          "code": "000001",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000020",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000026",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000028",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000032",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000039",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000066",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000088",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000157",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000333",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000404",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000423",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000429",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000526",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000538",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000543",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000547",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000550",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000555",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000568",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000573",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000581",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000598",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000623",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000651",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000683",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000700",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000719",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000725",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000726",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000729",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000792",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000795",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000801",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000828",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000837",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000848",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000858",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000881",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000883",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000888",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000890",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000895",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000899",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000900",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000902",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000913",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000921",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000938",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000948",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000951",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000969",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000997",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "000999",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "001207",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "001211",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "001221",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "001226",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "001232",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "001306",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "001311",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "001325",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "001339",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "001872",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "001914",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "001965",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "001979",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002001",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002003",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002014",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002017",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002032",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002033",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002039",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002043",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002048",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002049",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002058",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002063",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002064",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002076",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002078",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002081",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002091",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002101",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002104",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002139",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002142",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002145",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002152",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002164",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002170",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002179",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002197",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002212",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002223",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002232",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002236",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002262",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002268",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002304",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002315",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002327",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002338",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002339",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002343",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002345",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002352",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002368",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002372",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002373",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002396",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002415",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002423",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002430",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002432",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002438",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002439",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002441",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002444",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002461",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002468",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002472",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002474",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002483",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002491",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002507",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002520",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002529",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002530",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002533",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002557",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002568",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002570",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002582",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002583",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002584",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002588",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002603",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002609",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002648",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002649",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002657",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002668",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002670",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002690",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002708",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002723",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002735",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002807",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002813",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002819",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002829",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002831",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002832",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002833",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002835",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002841",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002867",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002895",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002912",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002958",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002966",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002967",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002979",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002987",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "002992",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "003004",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "003013",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "003029",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "003040",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "003816",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300015",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300017",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300036",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300077",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300085",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300092",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300100",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300119",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300124",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300127",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300130",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300166",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300188",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300224",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300229",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300231",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300235",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300250",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300258",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300277",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300302",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300311",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300320",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300324",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300333",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300346",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300348",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300360",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300369",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300377",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300386",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300406",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300407",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300415",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300428",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300440",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300449",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300454",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300461",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300465",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300470",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300473",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300479",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300487",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300488",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300504",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300508",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300520",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300521",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300546",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300579",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300580",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300596",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300598",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300603",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300605",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300628",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300645",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300659",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300674",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300705",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300733",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300738",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300748",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300759",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300760",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300768",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300770",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300787",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300789",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300809",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300832",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300846",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300866",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300872",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300895",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300920",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300921",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300946",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300952",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300953",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300960",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300963",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "300979",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301033",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301035",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301039",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301052",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301062",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301087",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301100",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301109",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301119",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301141",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301148",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301153",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301159",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301162",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301165",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301175",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301191",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301208",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301215",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301225",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301229",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301252",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301261",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301270",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301288",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301291",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301306",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301331",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301360",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301368",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301376",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301391",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301398",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301510",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301512",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301513",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301529",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301550",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301571",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301575",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301600",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301603",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301608",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301638",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301689",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "301718",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600000",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600004",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600012",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600015",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600018",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600025",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600028",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600036",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600039",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600060",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600066",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600071",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600073",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600096",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600098",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600100",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600120",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600125",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600126",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600132",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600150",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600198",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600201",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600210",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600233",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600236",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600256",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600269",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600271",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600282",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600285",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600295",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600298",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600312",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600320",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600323",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600335",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600352",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600377",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600380",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600406",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600415",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600422",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600428",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600436",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600444",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600446",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600461",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600479",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600483",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600486",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600499",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600511",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600519",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600535",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600536",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600570",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600571",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600582",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600583",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600598",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600600",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600602",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600612",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600626",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600642",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600654",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600660",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600665",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600674",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600690",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600694",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600704",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600710",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600717",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600718",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600729",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600741",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600757",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600761",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600776",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600793",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600795",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600797",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600801",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600803",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600809",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600826",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600845",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600850",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600862",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600877",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600887",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600894",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600900",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600901",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600919",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600926",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600933",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600941",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600968",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600980",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600983",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600987",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600993",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600995",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "600998",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601000",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601001",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601009",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601018",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601021",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601033",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601038",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601058",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601068",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601083",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601088",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601098",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601100",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601107",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601117",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601128",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601139",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601156",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601158",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601166",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601169",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601177",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601186",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601216",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601225",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601228",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601288",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601298",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601318",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601328",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601330",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601333",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601336",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601339",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601360",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601390",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601398",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601528",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601577",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601598",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601601",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601618",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601658",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601665",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601668",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601669",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601717",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601728",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601766",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601800",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601816",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601818",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601825",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601838",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601882",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601886",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601900",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601916",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601919",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601928",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601965",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601985",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601997",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "601998",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603009",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603013",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603025",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603052",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603063",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603071",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603073",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603080",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603091",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603098",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603100",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603103",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603106",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603112",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603119",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603129",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603135",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603166",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603167",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603169",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603173",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603179",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603194",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603195",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603198",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603199",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603209",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603215",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603232",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603233",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603259",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603270",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603275",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603279",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603281",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603298",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603299",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603305",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603307",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603311",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603317",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603323",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603335",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603337",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603338",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603355",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603365",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603369",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603379",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603383",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603408",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603444",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603456",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603486",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603496",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603508",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603515",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603529",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603533",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603565",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603568",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603587",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603595",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603596",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603600",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603626",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603638",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603658",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603666",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603699",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603707",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603712",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603713",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603719",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603728",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603766",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603809",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603816",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603855",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603885",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603887",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603889",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603897",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603898",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603899",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603912",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603915",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603926",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603927",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603939",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "603998",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "605056",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "605080",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "605098",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "605099",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "605133",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "605179",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "605318",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "605366",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "605577",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688009",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688010",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688017",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688023",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688027",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688030",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688031",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688036",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688038",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688046",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688051",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688057",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688060",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688073",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688077",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688081",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688087",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688097",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688107",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688118",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688126",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688128",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688131",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688132",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688139",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688155",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688162",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688171",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688175",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688187",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688188",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688192",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688203",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688215",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688225",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688229",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688232",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688244",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688253",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688262",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688293",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688320",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688334",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688351",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688387",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688410",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688425",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688433",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688435",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688475",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688489",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688500",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688509",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688511",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688518",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688550",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688556",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688558",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688561",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688562",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688569",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688577",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688579",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688588",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688590",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688595",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688607",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688615",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688617",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688631",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688648",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688651",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688665",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688667",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688690",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688692",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688696",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688697",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688709",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688772",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "688778",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "920015",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "920061",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "920092",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "920171",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "920207",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "920476",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "920505",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "920564",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "920693",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "920799",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "920906",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "920953",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        },
+        {
+          "code": "920978",
+          "decision": "NOT_EVALUATED_FOR_SLOT",
+          "reason": "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT"
+        }
+      ],
+      "observed_at": "2026-12-31T09:35:34.047968+08:00",
+      "opportunities": [],
+      "opportunity_observations": [],
+      "opportunity_reconciliation": {
+        "accounted_candidates": 667,
+        "first_rejection_counts": {},
+        "not_evaluated_candidates": 667,
+        "not_evaluated_reason_counts": {
+          "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT": 667
+        },
+        "outcomes": {},
+        "scanner_hits": 667,
+        "status": "PASS",
+        "unique_opportunities": 0,
+        "unique_scanner_candidates": 667
+      },
+      "qualification_data_status": "NOT_EVALUATED",
+      "qualification_rule_version": "CANONICAL_ENTRY_V2_20260916",
+      "rows": [],
+      "slot": "09:35",
+      "summary": {
+        "DATA_INSUFFICIENT": 0,
+        "EXECUTABLE": 0,
+        "EXISTING_SIGNAL": 0,
+        "FILLED": 0,
+        "MERGED_STRATEGY_VOTE": 0,
+        "NEW_SIGNAL": 0,
+        "QUALIFIED": 0,
+        "STRATEGY_REJECTED": 0,
+        "all_rejection_counts": {},
+        "evaluated_setups": 0,
+        "execution_rejection_counts": {},
+        "first_rejection_counts": {},
+        "qualified_opportunities": 0
+      },
+      "trade_date": "2026-12-31"
+    },
+    "alert_error": null,
+    "alert_events": [
+      {
+        "event_id": "TA_063bf090dc9da35140a2bf50",
+        "notify": true,
+        "state": "PRE_ALERT"
+      }
+    ],
+    "chain_errors": {},
+    "funnel": {
+      "admission_mode": "LIFECYCLE_ONLY",
+      "admission_status": "AUDITED",
+      "buy_event_count": 0,
+      "confirmed_signals": 0,
+      "data_insufficient": 0,
+      "executable_signals": 0,
+      "execution_rejection_counts": {},
+      "existing_signals": 0,
+      "exit_event_count": 0,
+      "model_fills": 0,
+      "not_evaluated_candidates": 667,
+      "observed_new_signals": 0,
+      "opportunity_reconciliation": {
+        "accounted_candidates": 667,
+        "first_rejection_counts": {},
+        "not_evaluated_candidates": 667,
+        "not_evaluated_reason_counts": {
+          "DYNAMIC_DISCOVERY_DISABLED_FOR_SLOT": 667
+        },
+        "outcomes": {},
+        "scanner_hits": 667,
+        "status": "PASS",
+        "unique_opportunities": 0,
+        "unique_scanner_candidates": 667
+      },
+      "qualification_coverage": {
+        "determined": 5382,
+        "meets_minimum": true,
+        "minimum": 0.95,
+        "missing": 2,
+        "outside_mainline": 5010,
+        "ratio": 0.99962852897474,
+        "scope": "ORIGINAL_SCANNER_CANDIDATE_STOCKS",
+        "source": "HITHINK_CURRENT_INDEX_MEMBERSHIP_V1",
+        "total": 5384
+      },
+      "qualification_data_status": "NOT_EVALUATED",
+      "qualified_opportunities": 0,
+      "qualified_setups": 0,
+      "qualified_strategy_votes": 0,
+      "scanner_hits": 667,
+      "signals": 0,
+      "strategy_rejected": 0,
+      "top_execution": 0,
+      "universe": 5393
+    },
+    "model_account": {
+      "account_return_pct": null,
+      "account_status": "PASS",
+      "capital_basis_status": "FUNDING_LEDGER_UNVERIFIED",
+      "cash": 11826652.2,
+      "historical_review_open_positions": 0,
+      "inferred_net_funding": 12000000.0,
+      "mark_asof": "2026-12-31T09:35:34.047968+08:00",
+      "market_value": 0,
+      "net_asset_value": 11826652.2,
+      "position_count": 0,
+      "position_rules": "EXISTING_BROKER_UNCHANGED",
+      "positions": [],
+      "priced_positions": 0,
+      "real_positions_read": false,
+      "realized_pnl_all_books": -173347.8,
+      "scope": "MODEL_ACCOUNT_ONLY",
+      "total_pnl_all_books": -173347.8,
+      "unique_held_symbols": 0,
+      "unrealized_pnl": 0,
+      "verified_strategy_closed_count": 104,
+      "verified_strategy_realized_pnl": -132685.41
+    },
+    "model_fill_count": 0,
+    "model_position_count": 0,
+    "opportunity_observations": [],
+    "real_positions_read": false,
+    "reconciliation": {
+      "counts": {
+        "BUY_EVENT_COUNT": 212,
+        "CLOSED_POSITION_COUNT": 212,
+        "EXIT_EVENT_COUNT": 212,
+        "MODEL_POSITION_CREATED_COUNT": 212,
+        "OPEN_MODEL_POSITION_COUNT": 0,
+        "RENDERER_POSITION_COUNT": 0
+      },
+      "errors": [],
+      "real_positions_read": false,
+      "slot_buy_count": 0,
+      "slot_sell_count": 0,
+      "sources": [
+        {
+          "path": "/Users/yangxin/Library/Application Support/YangTradingRuntime/runtime_data/signal_engine/A/signal_event.jsonl",
+          "sha256": "56d84a3e3b62434d20f553edacca051ded75dbc765515e949ce67f98a18472c4"
+        },
+        {
+          "path": "/Users/yangxin/Library/Application Support/YangTradingRuntime/runtime_data/signal_engine/A/model_portfolio/paper_broker.json",
+          "sha256": "5b670f63fb1a6764252df6e44f689873ebb8bde1046ab24623b183b87bbe8db2"
+        },
+        {
+          "path": "/Users/yangxin/Library/Application Support/YangTradingRuntime/runtime_data/signal_engine/B/signal_event.jsonl",
+          "sha256": "fc81a8976f8d043d6a8e78b772e3b6db22d749242b385bc9d00fbdc34bf890e5"
+        },
+        {
+          "path": "/Users/yangxin/Library/Application Support/YangTradingRuntime/runtime_data/signal_engine/B/model_portfolio/paper_broker.json",
+          "sha256": "24152bb020e33facab5b52ec217c435f898c377ac3d70218416c2b0a527f8d9e"
+        },
+        {
+          "path": "/Users/yangxin/Library/Application Support/YangTradingRuntime/runtime_data/signal_engine/B/fill_imports.jsonl",
+          "sha256": "120022ae3556f456fe85cd960ada921587357c4851de045f85ed00fe510353a3"
+        }
+      ],
+      "status": "PASS"
+    },
+    "render_lines": [
+      "> 模型账户（PaperBroker 模拟）｜以下为模拟状态与模拟成交，非实盘指令，不构成买卖建议。  ",
+      "## Trading Desk · 交易盯盘",
+      "2026-12-31　09:35 ｜ 模型账户  ",
+      "",
+      "**当前状态｜不新增 · 优先跟踪已有持仓风险**  ",
+      "漏斗｜扫描 5 → 合格 5 → 确认 0 → 可执行 0 → 成交 0  ",
+      "",
+      "---",
+      "",
+      "市场：**禁止新增**  ",
+      "主线 Top 3｜**数据安全** · **华为鲲鹏** · **信创**  ",
+      "",
+      "今日5只：**早盘锁定 · 持续跟踪**  ",
+      "",
+      "**天融信（002212）｜待确认**  ",
+      "现价 11.29　触发 11.28–11.45　**止损 7.39**  ",
+      "模型状态：市场条件未通过，暂不新增  ",
+      "",
+      "**启明星辰（002439）｜待确认**  ",
+      "现价 21.54　触发 21.30–21.62　**止损 15.99**  ",
+      "模型状态：市场条件未通过，暂不新增  ",
+      "",
+      "**西安饮食（000721）｜已取消**  ",
+      "现价 8.20　触发 11.33–11.50　**止损 8.65**  ",
+      "模型状态：本次不再触发  ",
+      "",
+      "**兰石重装（603169）｜观察**  ",
+      "现价 6.93　触发 7.60–7.71　**止损 6.11**  ",
+      "模型状态：等待条件确认  ",
+      "",
+      "**光洋股份（002708）｜观察**  ",
+      "现价 31.80　触发 32.64–33.13　**止损 28.91**  ",
+      "模型状态：等待条件确认  ",
+      "",
+      "盘中新机会：**先看状态，再看价位**  ",
+      "",
+      "当前没有仍有效的盘中新机会。  ",
+      "",
+      "---",
+      "",
+      "模型账户：**持有 0只 / 0笔｜新买 0｜止盈 0｜止损 0**  ",
+      "可用现金 **11,826,652.20 元**　持仓市值 0.00 元  ",
+      "账户账面已实现 **-173,347.80 元**　持仓浮盈亏 **0.00 元**  ",
+      "账户合计盈亏 **-173,347.80 元**（账面口径，包含待复核历史交易）  ",
+      "账户收益率：本金流水未完整核验，暂不显示。  ",
+      "估值时点：2026-12-31 09:35:34；浮盈亏已扣买入费用，未扣未来卖出费用。  ",
+      "已核验战法样本：104笔已结束，净损益 -132,685.41 元；此数不代表整个账户收益。  ",
+      "",
+      "系统健康：**降级 · 部分数据或投递待核验**  "
+    ],
+    "signal_contract": "PASS",
+    "signals": [
+      {
+        "action": "SETUP",
+        "amount": 1780233300.0,
+        "code": "002212",
+        "definition": {
+          "baseline": 10.25,
+          "baseline_basis": "CANDIDATE_DAY_CLOSE_REQUIRED",
+          "benchmark_symbol": "000001.SH",
+          "buy_condition": {
+            "high": 11.45,
+            "low": 11.28,
+            "type": "PRICE_IN_ZONE"
+          },
+          "candidate_id": "2026-12-31:01:002212",
+          "code": "002212",
+          "code_sha256": "88d009e4280032deb64400221bca10e2d69a5fc4b6ce85da1b2005571489510c",
+          "confirm_condition": {
+            "type": "PRICE_IN_ZONE_AND_MARKET_GATE"
+          },
+          "confirm_conditions": {
+            "type": "PRICE_IN_ZONE_AND_MARKET_GATE"
+          },
+          "created_at": "2026-12-31T07:30:28.944801+08:00",
+          "execution_zone": [
+            11.28,
+            11.45
+          ],
+          "experiment_id": "forward-paper:6ce247a",
+          "funding_basis": "funding-sha256:1541884d3381af7346c203b48db89d4f3fba170bf24ec2303aced34d57a401e1",
+          "input_sha256": "8b890045a41bd8fac31dee4e54e7be46b4433cfc6a2cf3634a7ab9ef940b8909",
+          "last_transition": "2026-12-31T07:30:28.944801+08:00",
+          "last_update": "2026-12-31T07:30:28.944801+08:00",
+          "limit_up": 11.28,
+          "mainline_hypothesis": null,
+          "name": "天融信",
+          "rank_0730": 1,
+          "risk_level": "UNASSESSED",
+          "risk_price": 7.39,
+          "sector_membership_observed_at": "2026-12-31T06:45:07.699003+08:00",
+          "sector_symbols": [
+            "881272.TI",
+            "884296.TI"
+          ],
+          "setup_type": "首阴",
+          "signal_id": "sig_3523a8b86461266ffe743d4a",
+          "source_scan_priority": 66.1083168,
+          "source_score": null,
+          "source_score_deprecated": "renamed_to_scan_priority_20261014; it is tactics*20 + turnover, not an edge estimate",
+          "source_tactics": [
+            "首阴",
+            "容量中军",
+            "趋势突破"
+          ],
+          "source_timestamp": "2026-12-31T07:30:24+08:00",
+          "source_type": "TODAY_CANDIDATES",
+          "status": "WATCH",
+          "stop": 7.39,
+          "strategy": "首阴",
+          "strategy_family": "龙头首阴",
+          "strategy_id": "dragon_first_yin",
+          "strategy_version": "v1.0.2-20260930",
+          "symbol": "002212",
+          "time_stop": "2026-12-31T14:50:00+08:00",
+          "top2_fixed": true,
+          "tp1": 11.84,
+          "tp2": 12.41,
+          "trade_date": "2026-12-31",
+          "trading_date": "2026-12-31",
+          "trigger": 11.28,
+          "trigger_high": 11.45,
+          "trigger_low": 11.28,
+          "trigger_range": {
+            "high": 11.45,
+            "low": 11.28,
+            "reference_price": 11.28
+          }
+        },
+        "execution_checked_at": "2026-12-31T09:36:21.942715+08:00",
+        "execution_eligible": false,
+        "execution_zone": [
+          11.28,
+          11.45
+        ],
+        "fill": null,
+        "high": 11.42,
+        "join_status": "PASS",
+        "last_price": 11.29,
+        "limit_down": null,
+        "limit_up": null,
+        "low": 10.64,
+        "model_only": true,
+        "name": "天融信",
+        "new_state": "SETUP",
+        "observed_at": "2026-12-31T09:35:34.047968+08:00",
+        "old_state": "WATCH",
+        "open": 10.8,
+        "price": 11.29,
+        "quote_symbol": "002212.SZ",
+        "quote_timestamp": "2026-12-31T09:35:18+08:00",
+        "real_position_action": false,
+        "reason": "MARKET_GATE_BLOCKED",
+        "risk_price": 7.39,
+        "signal_id": "sig_3523a8b86461266ffe743d4a",
+        "slot": "09:35",
+        "source_timestamp": "2026-12-31T07:30:24+08:00",
+        "source_type": "TODAY_CANDIDATES",
+        "stop": 7.39,
+        "strategy": "首阴",
+        "symbol": "002212",
+        "terminal": false,
+        "tp1": 11.84,
+        "tp2": 12.41,
+        "trade_date": "2026-12-31",
+        "trading_day_id": "CN_A_20261231",
+        "trigger": 11.28,
+        "trigger_confirmed": false,
+        "volume": 162337240.0
+      },
+      {
+        "action": "SETUP",
+        "amount": 1247522090.0,
+        "code": "002439",
+        "definition": {
+          "baseline": 19.36,
+          "baseline_basis": "CANDIDATE_DAY_CLOSE_REQUIRED",
+          "benchmark_symbol": "000001.SH",
+          "buy_condition": {
+            "high": 21.62,
+            "low": 21.3,
+            "type": "PRICE_IN_ZONE"
+          },
+          "candidate_id": "2026-12-31:02:002439",
+          "code": "002439",
+          "code_sha256": "88d009e4280032deb64400221bca10e2d69a5fc4b6ce85da1b2005571489510c",
+          "confirm_condition": {
+            "type": "PRICE_IN_ZONE_AND_MARKET_GATE"
+          },
+          "confirm_conditions": {
+            "type": "PRICE_IN_ZONE_AND_MARKET_GATE"
+          },
+          "created_at": "2026-12-31T07:30:28.944801+08:00",
+          "execution_zone": [
+            21.3,
+            21.62
+          ],
+          "experiment_id": "forward-paper:6ce247a",
+          "funding_basis": "funding-sha256:1541884d3381af7346c203b48db89d4f3fba170bf24ec2303aced34d57a401e1",
+          "input_sha256": "8b890045a41bd8fac31dee4e54e7be46b4433cfc6a2cf3634a7ab9ef940b8909",
+          "last_transition": "2026-12-31T07:30:28.944801+08:00",
+          "last_update": "2026-12-31T07:30:28.944801+08:00",
+          "limit_up": 21.3,
+          "mainline_hypothesis": null,
+          "name": "启明星辰",
+          "rank_0730": 2,
+          "risk_level": "UNASSESSED",
+          "risk_price": 15.99,
+          "sector_membership_observed_at": "2026-12-31T06:45:07.699003+08:00",
+          "sector_symbols": [
+            "881272.TI",
+            "884296.TI"
+          ],
+          "setup_type": "容量中军",
+          "signal_id": "sig_21eb168324de3a12ac604994",
+          "source_scan_priority": 65.7297567,
+          "source_score": null,
+          "source_score_deprecated": "renamed_to_scan_priority_20261014; it is tactics*20 + turnover, not an edge estimate",
+          "source_tactics": [
+            "容量中军",
+            "趋势突破",
+            "二板定龙"
+          ],
+          "source_timestamp": "2026-12-31T07:30:24+08:00",
+          "source_type": "TODAY_CANDIDATES",
+          "status": "WATCH",
+          "stop": 15.99,
+          "strategy": "容量中军",
+          "strategy_family": "容量中军",
+          "strategy_id": "capacity_core",
+          "strategy_version": "v1.0.0-20260917",
+          "symbol": "002439",
+          "time_stop": "2026-12-31T14:50:00+08:00",
+          "top2_fixed": true,
+          "tp1": 22.37,
+          "tp2": 23.43,
+          "trade_date": "2026-12-31",
+          "trading_date": "2026-12-31",
+          "trigger": 21.3,
+          "trigger_high": 21.62,
+          "trigger_low": 21.3,
+          "trigger_range": {
+            "high": 21.62,
+            "low": 21.3,
+            "reference_price": 21.3
+          }
+        },
+        "execution_checked_at": "2026-12-31T09:36:21.949383+08:00",
+        "execution_eligible": false,
+        "execution_zone": [
+          21.3,
+          21.62
+        ],
+        "fill": null,
+        "high": 21.67,
+        "join_status": "PASS",
+        "last_price": 21.54,
+        "limit_down": null,
+        "limit_up": null,
+        "low": 20.8,
+        "model_only": true,
+        "name": "启明星辰",
+        "new_state": "SETUP",
+        "observed_at": "2026-12-31T09:35:34.047968+08:00",
+        "old_state": "SETUP",
+        "open": 21.06,
+        "price": 21.54,
+        "quote_symbol": "002439.SZ",
+        "quote_timestamp": "2026-12-31T09:35:18+08:00",
+        "real_position_action": false,
+        "reason": "MARKET_GATE_BLOCKED",
+        "risk_price": 15.99,
+        "signal_id": "sig_21eb168324de3a12ac604994",
+        "slot": "09:35",
+        "source_timestamp": "2026-12-31T07:30:24+08:00",
+        "source_type": "TODAY_CANDIDATES",
+        "stop": 15.99,
+        "strategy": "容量中军",
+        "symbol": "002439",
+        "terminal": false,
+        "tp1": 22.37,
+        "tp2": 23.43,
+        "trade_date": "2026-12-31",
+        "trading_day_id": "CN_A_20261231",
+        "trigger": 21.3,
+        "trigger_confirmed": false,
+        "volume": 58482919.0
+      },
+      {
+        "action": "CANCEL",
+        "amount": 336890060.0,
+        "code": "000721",
+        "definition": {
+          "baseline": 8.67,
+          "baseline_basis": "CANDIDATE_DAY_CLOSE_REQUIRED",
+          "benchmark_symbol": "000001.SH",
+          "buy_condition": {
+            "high": 11.5,
+            "low": 11.33,
+            "type": "PRICE_IN_ZONE"
+          },
+          "candidate_id": "2026-12-31:04:000721",
+          "code": "000721",
+          "code_sha256": "88d009e4280032deb64400221bca10e2d69a5fc4b6ce85da1b2005571489510c",
+          "confirm_condition": {
+            "type": "PRICE_IN_ZONE_AND_MARKET_GATE"
+          },
+          "confirm_conditions": {
+            "type": "PRICE_IN_ZONE_AND_MARKET_GATE"
+          },
+          "created_at": "2026-12-31T07:30:28.944801+08:00",
+          "execution_zone": [
+            11.33,
+            11.5
+          ],
+          "experiment_id": "forward-paper:6ce247a",
+          "funding_basis": "funding-sha256:1541884d3381af7346c203b48db89d4f3fba170bf24ec2303aced34d57a401e1",
+          "input_sha256": "8b890045a41bd8fac31dee4e54e7be46b4433cfc6a2cf3634a7ab9ef940b8909",
+          "last_transition": "2026-12-31T07:30:28.944801+08:00",
+          "last_update": "2026-12-31T07:30:28.944801+08:00",
+          "limit_up": 9.54,
+          "mainline_hypothesis": null,
+          "name": "西安饮食",
+          "rank_0730": 4,
+          "risk_level": "UNASSESSED",
+          "risk_price": 8.65,
+          "sector_membership_observed_at": "2026-12-31T06:45:07.699003+08:00",
+          "sector_symbols": [
+            "881160.TI",
+            "884168.TI"
+          ],
+          "setup_type": "首阴",
+          "signal_id": "sig_72363105c359ae8d615def2e",
+          "source_scan_priority": 61.7493118,
+          "source_score": null,
+          "source_score_deprecated": "renamed_to_scan_priority_20261014; it is tactics*20 + turnover, not an edge estimate",
+          "source_tactics": [
+            "首阴",
+            "容量中军",
+            "趋势突破"
+          ],
+          "source_timestamp": "2026-12-31T07:30:24+08:00",
+          "source_type": "TODAY_CANDIDATES",
+          "status": "WATCH",
+          "stop": 8.65,
+          "strategy": "首阴",
+          "strategy_family": "龙头首阴",
+          "strategy_id": "dragon_first_yin",
+          "strategy_version": "v1.0.2-20260930",
+          "symbol": "000721",
+          "time_stop": "2026-12-31T14:50:00+08:00",
+          "top2_fixed": false,
+          "tp1": 11.9,
+          "tp2": 12.46,
+          "trade_date": "2026-12-31",
+          "trading_date": "2026-12-31",
+          "trigger": 11.33,
+          "trigger_high": 11.5,
+          "trigger_low": 11.33,
+          "trigger_range": {
+            "high": 11.5,
+            "low": 11.33,
+            "reference_price": 11.33
+          }
+        },
+        "execution_checked_at": "2026-12-31T09:36:21.949668+08:00",
+        "execution_eligible": false,
+        "execution_zone": [
+          11.33,
+          11.5
+        ],
+        "fill": null,
+        "high": 8.68,
+        "join_status": "PASS",
+        "last_price": 8.2,
+        "limit_down": null,
+        "limit_up": null,
+        "low": 8.13,
+        "model_only": true,
+        "name": "西安饮食",
+        "new_state": "CANCEL",
+        "observed_at": "2026-12-31T09:35:34.047968+08:00",
+        "old_state": "CANCEL",
+        "open": 8.56,
+        "price": 8.2,
+        "quote_symbol": "000721.SZ",
+        "quote_timestamp": "2026-12-31T09:35:18+08:00",
+        "real_position_action": false,
+        "reason": "TERMINAL_PRESERVED",
+        "risk_price": 8.65,
+        "signal_id": "sig_72363105c359ae8d615def2e",
+        "slot": "09:35",
+        "source_timestamp": "2026-12-31T07:30:24+08:00",
+        "source_type": "TODAY_CANDIDATES",
+        "stop": 8.65,
+        "strategy": "首阴",
+        "symbol": "000721",
+        "terminal": true,
+        "tp1": 11.9,
+        "tp2": 12.46,
+        "trade_date": "2026-12-31",
+        "trading_day_id": "CN_A_20261231",
+        "trigger": 11.33,
+        "trigger_confirmed": false,
+        "volume": 39949408.0
+      },
+      {
+        "action": "WATCH",
+        "amount": 205335630.0,
+        "code": "603169",
+        "definition": {
+          "baseline": 6.91,
+          "baseline_basis": "CANDIDATE_DAY_CLOSE_REQUIRED",
+          "benchmark_symbol": "000001.SH",
+          "buy_condition": {
+            "high": 7.71,
+            "low": 7.6,
+            "type": "PRICE_IN_ZONE"
+          },
+          "candidate_id": "2026-12-31:05:603169",
+          "code": "603169",
+          "code_sha256": "88d009e4280032deb64400221bca10e2d69a5fc4b6ce85da1b2005571489510c",
+          "confirm_condition": {
+            "type": "PRICE_IN_ZONE_AND_MARKET_GATE"
+          },
+          "confirm_conditions": {
+            "type": "PRICE_IN_ZONE_AND_MARKET_GATE"
+          },
+          "created_at": "2026-12-31T07:30:28.944801+08:00",
+          "execution_zone": [
+            7.6,
+            7.71
+          ],
+          "experiment_id": "forward-paper:6ce247a",
+          "funding_basis": "funding-sha256:1541884d3381af7346c203b48db89d4f3fba170bf24ec2303aced34d57a401e1",
+          "input_sha256": "8b890045a41bd8fac31dee4e54e7be46b4433cfc6a2cf3634a7ab9ef940b8909",
+          "last_transition": "2026-12-31T07:30:28.944801+08:00",
+          "last_update": "2026-12-31T07:30:28.944801+08:00",
+          "limit_up": 7.6,
+          "mainline_hypothesis": null,
+          "name": "兰石重装",
+          "rank_0730": 5,
+          "risk_level": "UNASSESSED",
+          "risk_price": 6.11,
+          "sector_membership_observed_at": "2026-12-31T06:45:07.699003+08:00",
+          "sector_symbols": [
+            "881118.TI",
+            "884080.TI"
+          ],
+          "setup_type": "首阴",
+          "signal_id": "sig_890e43afb19ac7e235d01e1b",
+          "source_scan_priority": 61.3822997,
+          "source_score": null,
+          "source_score_deprecated": "renamed_to_scan_priority_20261014; it is tactics*20 + turnover, not an edge estimate",
+          "source_tactics": [
+            "首阴",
+            "容量中军",
+            "趋势突破"
+          ],
+          "source_timestamp": "2026-12-31T07:30:24+08:00",
+          "source_type": "TODAY_CANDIDATES",
+          "status": "WATCH",
+          "stop": 6.11,
+          "strategy": "首阴",
+          "strategy_family": "龙头首阴",
+          "strategy_id": "dragon_first_yin",
+          "strategy_version": "v1.0.2-20260930",
+          "symbol": "603169",
+          "time_stop": "2026-12-31T14:50:00+08:00",
+          "top2_fixed": false,
+          "tp1": 7.98,
+          "tp2": 8.36,
+          "trade_date": "2026-12-31",
+          "trading_date": "2026-12-31",
+          "trigger": 7.6,
+          "trigger_high": 7.71,
+          "trigger_low": 7.6,
+          "trigger_range": {
+            "high": 7.71,
+            "low": 7.6,
+            "reference_price": 7.6
+          }
+        },
+        "execution_checked_at": "2026-12-31T09:36:21.949778+08:00",
+        "execution_eligible": false,
+        "execution_zone": [
+          7.6,
+          7.71
+        ],
+        "fill": null,
+        "high": 7.0,
+        "join_status": "PASS",
+        "last_price": 6.93,
+        "limit_down": null,
+        "limit_up": null,
+        "low": 6.66,
+        "model_only": true,
+        "name": "兰石重装",
+        "new_state": "WATCH",
+        "observed_at": "2026-12-31T09:35:34.047968+08:00",
+        "old_state": "WATCH",
+        "open": 6.85,
+        "price": 6.93,
+        "quote_symbol": "603169.SH",
+        "quote_timestamp": "2026-12-31T09:35:18+08:00",
+        "real_position_action": false,
+        "reason": "PRICE_OUTSIDE_TRIGGER_ZONE",
+        "risk_price": 6.11,
+        "signal_id": "sig_890e43afb19ac7e235d01e1b",
+        "slot": "09:35",
+        "source_timestamp": "2026-12-31T07:30:24+08:00",
+        "source_type": "TODAY_CANDIDATES",
+        "stop": 6.11,
+        "strategy": "首阴",
+        "symbol": "603169",
+        "terminal": false,
+        "tp1": 7.98,
+        "tp2": 8.36,
+        "trade_date": "2026-12-31",
+        "trading_day_id": "CN_A_20261231",
+        "trigger": 7.6,
+        "trigger_confirmed": false,
+        "volume": 30077562.0
+      },
+      {
+        "action": "WATCH",
+        "amount": 356408180.0,
+        "code": "002708",
+        "definition": {
+          "baseline": 30.38,
+          "baseline_basis": "CANDIDATE_DAY_CLOSE_REQUIRED",
+          "benchmark_symbol": "000001.SH",
+          "buy_condition": {
+            "high": 33.13,
+            "low": 32.64,
+            "type": "PRICE_IN_ZONE"
+          },
+          "candidate_id": "2026-12-31:03:002708",
+          "code": "002708",
+          "code_sha256": "88d009e4280032deb64400221bca10e2d69a5fc4b6ce85da1b2005571489510c",
+          "confirm_condition": {
+            "type": "PRICE_IN_ZONE_AND_MARKET_GATE"
+          },
+          "confirm_conditions": {
+            "type": "PRICE_IN_ZONE_AND_MARKET_GATE"
+          },
+          "created_at": "2026-12-31T07:30:28.944801+08:00",
+          "execution_zone": [
+            32.64,
+            33.13
+          ],
+          "experiment_id": "forward-paper:6ce247a",
+          "funding_basis": "funding-sha256:1541884d3381af7346c203b48db89d4f3fba170bf24ec2303aced34d57a401e1",
+          "input_sha256": "8b890045a41bd8fac31dee4e54e7be46b4433cfc6a2cf3634a7ab9ef940b8909",
+          "last_transition": "2026-12-31T07:30:28.944801+08:00",
+          "last_update": "2026-12-31T07:30:28.944801+08:00",
+          "limit_up": 33.42,
+          "mainline_hypothesis": null,
+          "name": "光洋股份",
+          "rank_0730": 3,
+          "risk_level": "UNASSESSED",
+          "risk_price": 28.91,
+          "sector_membership_observed_at": "2026-12-31T06:45:07.699003+08:00",
+          "sector_symbols": [
+            "881126.TI",
+            "884290.TI"
+          ],
+          "setup_type": "首阴",
+          "signal_id": "sig_fea2bf297c09de9c43550650",
+          "source_scan_priority": 62.3796667,
+          "source_score": null,
+          "source_score_deprecated": "renamed_to_scan_priority_20261014; it is tactics*20 + turnover, not an edge estimate",
+          "source_tactics": [
+            "首阴",
+            "容量中军",
+            "趋势突破"
+          ],
+          "source_timestamp": "2026-12-31T07:30:24+08:00",
+          "source_type": "TODAY_CANDIDATES",
+          "status": "WATCH",
+          "stop": 28.91,
+          "strategy": "首阴",
+          "strategy_family": "龙头首阴",
+          "strategy_id": "dragon_first_yin",
+          "strategy_version": "v1.0.2-20260930",
+          "symbol": "002708",
+          "time_stop": "2026-12-31T14:50:00+08:00",
+          "top2_fixed": false,
+          "tp1": 34.27,
+          "tp2": 35.9,
+          "trade_date": "2026-12-31",
+          "trading_date": "2026-12-31",
+          "trigger": 32.64,
+          "trigger_high": 33.13,
+          "trigger_low": 32.64,
+          "trigger_range": {
+            "high": 33.13,
+            "low": 32.64,
+            "reference_price": 32.64
+          }
+        },
+        "execution_checked_at": "2026-12-31T09:36:21.950020+08:00",
+        "execution_eligible": false,
+        "execution_zone": [
+          32.64,
+          33.13
+        ],
+        "fill": null,
+        "high": 31.86,
+        "join_status": "PASS",
+        "last_price": 31.8,
+        "limit_down": null,
+        "limit_up": null,
+        "low": 29.99,
+        "model_only": true,
+        "name": "光洋股份",
+        "new_state": "WATCH",
+        "observed_at": "2026-12-31T09:35:34.047968+08:00",
+        "old_state": "WATCH",
+        "open": 30.13,
+        "price": 31.8,
+        "quote_symbol": "002708.SZ",
+        "quote_timestamp": "2026-12-31T09:35:18+08:00",
+        "real_position_action": false,
+        "reason": "PRICE_OUTSIDE_TRIGGER_ZONE",
+        "risk_price": 28.91,
+        "signal_id": "sig_fea2bf297c09de9c43550650",
+        "slot": "09:35",
+        "source_timestamp": "2026-12-31T07:30:24+08:00",
+        "source_type": "TODAY_CANDIDATES",
+        "stop": 28.91,
+        "strategy": "首阴",
+        "symbol": "002708",
+        "terminal": false,
+        "tp1": 34.27,
+        "tp2": 35.9,
+        "trade_date": "2026-12-31",
+        "trading_day_id": "CN_A_20261231",
+        "trigger": 32.64,
+        "trigger_confirmed": false,
+        "volume": 11632278.0
+      }
+    ],
+    "status": "JOB_PARTIAL",
+    "supervisor": {
+      "a_track": "OK",
+      "attempts": 1,
+      "auto_pause": false,
+      "b_track": "OK",
+      "checked_at": "2026-12-31T09:35:34.047968+08:00",
+      "checks": {
+        "AGENT_HEARTBEAT": "PASS",
+        "DB": "PASS",
+        "HISTORICAL_40D": "DATA_GAP",
+        "HITHINK": "PASS",
+        "MAINLINE": "PASS",
+        "MODEL_POSITION_FUNNEL": "PASS",
+        "OPPORTUNITY_RECONCILIATION": "PASS",
+        "PUBLISHER": "PENDING",
+        "SCANNER": "INCOMPLETE",
+        "SCHEDULER": "PASS",
+        "SIGNAL_CONTINUITY": "PASS",
+        "USER_OUTPUT": "PASS"
+      },
+      "day": "2026-12-31",
+      "health_checked_at": "2026-12-31T09:37:19.498868+08:00",
+      "historical_days": 34,
+      "hithink_coverage": {
+        "expected": 5393,
+        "ratio": 0.9987020211385129,
+        "status": "PASS",
+        "valid": 5386
+      },
+      "master": "TRADING_DESK_MASTER",
+      "missing_historical_days": [
+        "2026-11-17",
+        "2026-11-18",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-24",
+        "2026-12-25"
+      ],
+      "real_positions_read": false,
+      "reconciliation": {
+        "counts": {
+          "BUY_EVENT_COUNT": 212,
+          "CLOSED_POSITION_COUNT": 212,
+          "EXIT_EVENT_COUNT": 212,
+          "MODEL_POSITION_CREATED_COUNT": 212,
+          "OPEN_MODEL_POSITION_COUNT": 0,
+          "RENDERER_POSITION_COUNT": 0
+        },
+        "errors": [],
+        "real_positions_read": false,
+        "slot_buy_count": 0,
+        "slot_sell_count": 0,
+        "sources": [
+          {
+            "path": "/Users/yangxin/Library/Application Support/YangTradingRuntime/runtime_data/signal_engine/A/signal_event.jsonl",
+            "sha256": "56d84a3e3b62434d20f553edacca051ded75dbc765515e949ce67f98a18472c4"
+          },
+          {
+            "path": "/Users/yangxin/Library/Application Support/YangTradingRuntime/runtime_data/signal_engine/A/model_portfolio/paper_broker.json",
+            "sha256": "5b670f63fb1a6764252df6e44f689873ebb8bde1046ab24623b183b87bbe8db2"
+          },
+          {
+            "path": "/Users/yangxin/Library/Application Support/YangTradingRuntime/runtime_data/signal_engine/B/signal_event.jsonl",
+            "sha256": "fc81a8976f8d043d6a8e78b772e3b6db22d749242b385bc9d00fbdc34bf890e5"
+          },
+          {
+            "path": "/Users/yangxin/Library/Application Support/YangTradingRuntime/runtime_data/signal_engine/B/model_portfolio/paper_broker.json",
+            "sha256": "24152bb020e33facab5b52ec217c435f898c377ac3d70218416c2b0a527f8d9e"
+          },
+          {
+            "path": "/Users/yangxin/Library/Application Support/YangTradingRuntime/runtime_data/signal_engine/B/fill_imports.jsonl",
+            "sha256": "120022ae3556f456fe85cd960ada921587357c4851de045f85ed00fe510353a3"
+          }
+        ],
+        "status": "PASS"
+      },
+      "retry_required": false,
+      "slot": "09:35",
+      "status": "DEGRADED",
+      "user_output_audit": {
+        "errors": [],
+        "facts_modified": false,
+        "scope": "CARD_ACCOUNT_AND_USER_CONTRACT",
+        "status": "PASS"
+      }
+    },
+    "user_visible": false
+  },
+  "signal_count": 5,
+  "signal_status": "SIGNAL_READY",
+  "signals": [
+    {
+      "action": "SETUP",
+      "amount": 1780233300.0,
+      "code": "002212",
+      "definition": {
+        "baseline": 10.25,
+        "baseline_basis": "CANDIDATE_DAY_CLOSE_REQUIRED",
+        "benchmark_symbol": "000001.SH",
+        "buy_condition": {
+          "high": 11.45,
+          "low": 11.28,
+          "type": "PRICE_IN_ZONE"
+        },
+        "candidate_id": "2026-12-31:01:002212",
+        "code": "002212",
+        "code_sha256": "88d009e4280032deb64400221bca10e2d69a5fc4b6ce85da1b2005571489510c",
+        "confirm_condition": {
+          "type": "PRICE_IN_ZONE_AND_MARKET_GATE"
+        },
+        "confirm_conditions": {
+          "type": "PRICE_IN_ZONE_AND_MARKET_GATE"
+        },
+        "created_at": "2026-12-31T07:30:28.944801+08:00",
+        "execution_zone": [
+          11.28,
+          11.45
+        ],
+        "experiment_id": "forward-paper:6ce247a",
+        "funding_basis": "funding-sha256:1541884d3381af7346c203b48db89d4f3fba170bf24ec2303aced34d57a401e1",
+        "input_sha256": "8b890045a41bd8fac31dee4e54e7be46b4433cfc6a2cf3634a7ab9ef940b8909",
+        "last_transition": "2026-12-31T07:30:28.944801+08:00",
+        "last_update": "2026-12-31T07:30:28.944801+08:00",
+        "limit_up": 11.28,
+        "mainline_hypothesis": null,
+        "name": "天融信",
+        "rank_0730": 1,
+        "risk_level": "UNASSESSED",
+        "risk_price": 7.39,
+        "sector_membership_observed_at": "2026-12-31T06:45:07.699003+08:00",
+        "sector_symbols": [
+          "881272.TI",
+          "884296.TI"
+        ],
+        "setup_type": "首阴",
+        "signal_id": "sig_3523a8b86461266ffe743d4a",
+        "source_scan_priority": 66.1083168,
+        "source_score": null,
+        "source_score_deprecated": "renamed_to_scan_priority_20261014; it is tactics*20 + turnover, not an edge estimate",
+        "source_tactics": [
+          "首阴",
+          "容量中军",
+          "趋势突破"
+        ],
+        "source_timestamp": "2026-12-31T07:30:24+08:00",
+        "source_type": "TODAY_CANDIDATES",
+        "status": "WATCH",
+        "stop": 7.39,
+        "strategy": "首阴",
+        "strategy_family": "龙头首阴",
+        "strategy_id": "dragon_first_yin",
+        "strategy_version": "v1.0.2-20260930",
+        "symbol": "002212",
+        "time_stop": "2026-12-31T14:50:00+08:00",
+        "top2_fixed": true,
+        "tp1": 11.84,
+        "tp2": 12.41,
+        "trade_date": "2026-12-31",
+        "trading_date": "2026-12-31",
+        "trigger": 11.28,
+        "trigger_high": 11.45,
+        "trigger_low": 11.28,
+        "trigger_range": {
+          "high": 11.45,
+          "low": 11.28,
+          "reference_price": 11.28
+        }
+      },
+      "execution_checked_at": "2026-12-31T09:36:21.942715+08:00",
+      "execution_eligible": false,
+      "execution_zone": [
+        11.28,
+        11.45
+      ],
+      "fill": null,
+      "high": 11.42,
+      "join_status": "PASS",
+      "last_price": 11.29,
+      "limit_down": null,
+      "limit_up": null,
+      "low": 10.64,
+      "model_only": true,
+      "name": "天融信",
+      "new_state": "SETUP",
+      "observed_at": "2026-12-31T09:35:34.047968+08:00",
+      "old_state": "WATCH",
+      "open": 10.8,
+      "price": 11.29,
+      "quote_symbol": "002212.SZ",
+      "quote_timestamp": "2026-12-31T09:35:18+08:00",
+      "real_position_action": false,
+      "reason": "MARKET_GATE_BLOCKED",
+      "risk_price": 7.39,
+      "signal_id": "sig_3523a8b86461266ffe743d4a",
+      "slot": "09:35",
+      "source_timestamp": "2026-12-31T07:30:24+08:00",
+      "source_type": "TODAY_CANDIDATES",
+      "stop": 7.39,
+      "strategy": "首阴",
+      "symbol": "002212",
+      "terminal": false,
+      "tp1": 11.84,
+      "tp2": 12.41,
+      "trade_date": "2026-12-31",
+      "trading_day_id": "CN_A_20261231",
+      "trigger": 11.28,
+      "trigger_confirmed": false,
+      "volume": 162337240.0
+    },
+    {
+      "action": "SETUP",
+      "amount": 1247522090.0,
+      "code": "002439",
+      "definition": {
+        "baseline": 19.36,
+        "baseline_basis": "CANDIDATE_DAY_CLOSE_REQUIRED",
+        "benchmark_symbol": "000001.SH",
+        "buy_condition": {
+          "high": 21.62,
+          "low": 21.3,
+          "type": "PRICE_IN_ZONE"
+        },
+        "candidate_id": "2026-12-31:02:002439",
+        "code": "002439",
+        "code_sha256": "88d009e4280032deb64400221bca10e2d69a5fc4b6ce85da1b2005571489510c",
+        "confirm_condition": {
+          "type": "PRICE_IN_ZONE_AND_MARKET_GATE"
+        },
+        "confirm_conditions": {
+          "type": "PRICE_IN_ZONE_AND_MARKET_GATE"
+        },
+        "created_at": "2026-12-31T07:30:28.944801+08:00",
+        "execution_zone": [
+          21.3,
+          21.62
+        ],
+        "experiment_id": "forward-paper:6ce247a",
+        "funding_basis": "funding-sha256:1541884d3381af7346c203b48db89d4f3fba170bf24ec2303aced34d57a401e1",
+        "input_sha256": "8b890045a41bd8fac31dee4e54e7be46b4433cfc6a2cf3634a7ab9ef940b8909",
+        "last_transition": "2026-12-31T07:30:28.944801+08:00",
+        "last_update": "2026-12-31T07:30:28.944801+08:00",
+        "limit_up": 21.3,
+        "mainline_hypothesis": null,
+        "name": "启明星辰",
+        "rank_0730": 2,
+        "risk_level": "UNASSESSED",
+        "risk_price": 15.99,
+        "sector_membership_observed_at": "2026-12-31T06:45:07.699003+08:00",
+        "sector_symbols": [
+          "881272.TI",
+          "884296.TI"
+        ],
+        "setup_type": "容量中军",
+        "signal_id": "sig_21eb168324de3a12ac604994",
+        "source_scan_priority": 65.7297567,
+        "source_score": null,
+        "source_score_deprecated": "renamed_to_scan_priority_20261014; it is tactics*20 + turnover, not an edge estimate",
+        "source_tactics": [
+          "容量中军",
+          "趋势突破",
+          "二板定龙"
+        ],
+        "source_timestamp": "2026-12-31T07:30:24+08:00",
+        "source_type": "TODAY_CANDIDATES",
+        "status": "WATCH",
+        "stop": 15.99,
+        "strategy": "容量中军",
+        "strategy_family": "容量中军",
+        "strategy_id": "capacity_core",
+        "strategy_version": "v1.0.0-20260917",
+        "symbol": "002439",
+        "time_stop": "2026-12-31T14:50:00+08:00",
+        "top2_fixed": true,
+        "tp1": 22.37,
+        "tp2": 23.43,
+        "trade_date": "2026-12-31",
+        "trading_date": "2026-12-31",
+        "trigger": 21.3,
+        "trigger_high": 21.62,
+        "trigger_low": 21.3,
+        "trigger_range": {
+          "high": 21.62,
+          "low": 21.3,
+          "reference_price": 21.3
+        }
+      },
+      "execution_checked_at": "2026-12-31T09:36:21.949383+08:00",
+      "execution_eligible": false,
+      "execution_zone": [
+        21.3,
+        21.62
+      ],
+      "fill": null,
+      "high": 21.67,
+      "join_status": "PASS",
+      "last_price": 21.54,
+      "limit_down": null,
+      "limit_up": null,
+      "low": 20.8,
+      "model_only": true,
+      "name": "启明星辰",
+      "new_state": "SETUP",
+      "observed_at": "2026-12-31T09:35:34.047968+08:00",
+      "old_state": "SETUP",
+      "open": 21.06,
+      "price": 21.54,
+      "quote_symbol": "002439.SZ",
+      "quote_timestamp": "2026-12-31T09:35:18+08:00",
+      "real_position_action": false,
+      "reason": "MARKET_GATE_BLOCKED",
+      "risk_price": 15.99,
+      "signal_id": "sig_21eb168324de3a12ac604994",
+      "slot": "09:35",
+      "source_timestamp": "2026-12-31T07:30:24+08:00",
+      "source_type": "TODAY_CANDIDATES",
+      "stop": 15.99,
+      "strategy": "容量中军",
+      "symbol": "002439",
+      "terminal": false,
+      "tp1": 22.37,
+      "tp2": 23.43,
+      "trade_date": "2026-12-31",
+      "trading_day_id": "CN_A_20261231",
+      "trigger": 21.3,
+      "trigger_confirmed": false,
+      "volume": 58482919.0
+    },
+    {
+      "action": "CANCEL",
+      "amount": 336890060.0,
+      "code": "000721",
+      "definition": {
+        "baseline": 8.67,
+        "baseline_basis": "CANDIDATE_DAY_CLOSE_REQUIRED",
+        "benchmark_symbol": "000001.SH",
+        "buy_condition": {
+          "high": 11.5,
+          "low": 11.33,
+          "type": "PRICE_IN_ZONE"
+        },
+        "candidate_id": "2026-12-31:04:000721",
+        "code": "000721",
+        "code_sha256": "88d009e4280032deb64400221bca10e2d69a5fc4b6ce85da1b2005571489510c",
+        "confirm_condition": {
+          "type": "PRICE_IN_ZONE_AND_MARKET_GATE"
+        },
+        "confirm_conditions": {
+          "type": "PRICE_IN_ZONE_AND_MARKET_GATE"
+        },
+        "created_at": "2026-12-31T07:30:28.944801+08:00",
+        "execution_zone": [
+          11.33,
+          11.5
+        ],
+        "experiment_id": "forward-paper:6ce247a",
+        "funding_basis": "funding-sha256:1541884d3381af7346c203b48db89d4f3fba170bf24ec2303aced34d57a401e1",
+        "input_sha256": "8b890045a41bd8fac31dee4e54e7be46b4433cfc6a2cf3634a7ab9ef940b8909",
+        "last_transition": "2026-12-31T07:30:28.944801+08:00",
+        "last_update": "2026-12-31T07:30:28.944801+08:00",
+        "limit_up": 9.54,
+        "mainline_hypothesis": null,
+        "name": "西安饮食",
+        "rank_0730": 4,
+        "risk_level": "UNASSESSED",
+        "risk_price": 8.65,
+        "sector_membership_observed_at": "2026-12-31T06:45:07.699003+08:00",
+        "sector_symbols": [
+          "881160.TI",
+          "884168.TI"
+        ],
+        "setup_type": "首阴",
+        "signal_id": "sig_72363105c359ae8d615def2e",
+        "source_scan_priority": 61.7493118,
+        "source_score": null,
+        "source_score_deprecated": "renamed_to_scan_priority_20261014; it is tactics*20 + turnover, not an edge estimate",
+        "source_tactics": [
+          "首阴",
+          "容量中军",
+          "趋势突破"
+        ],
+        "source_timestamp": "2026-12-31T07:30:24+08:00",
+        "source_type": "TODAY_CANDIDATES",
+        "status": "WATCH",
+        "stop": 8.65,
+        "strategy": "首阴",
+        "strategy_family": "龙头首阴",
+        "strategy_id": "dragon_first_yin",
+        "strategy_version": "v1.0.2-20260930",
+        "symbol": "000721",
+        "time_stop": "2026-12-31T14:50:00+08:00",
+        "top2_fixed": false,
+        "tp1": 11.9,
+        "tp2": 12.46,
+        "trade_date": "2026-12-31",
+        "trading_date": "2026-12-31",
+        "trigger": 11.33,
+        "trigger_high": 11.5,
+        "trigger_low": 11.33,
+        "trigger_range": {
+          "high": 11.5,
+          "low": 11.33,
+          "reference_price": 11.33
+        }
+      },
+      "execution_checked_at": "2026-12-31T09:36:21.949668+08:00",
+      "execution_eligible": false,
+      "execution_zone": [
+        11.33,
+        11.5
+      ],
+      "fill": null,
+      "high": 8.68,
+      "join_status": "PASS",
+      "last_price": 8.2,
+      "limit_down": null,
+      "limit_up": null,
+      "low": 8.13,
+      "model_only": true,
+      "name": "西安饮食",
+      "new_state": "CANCEL",
+      "observed_at": "2026-12-31T09:35:34.047968+08:00",
+      "old_state": "CANCEL",
+      "open": 8.56,
+      "price": 8.2,
+      "quote_symbol": "000721.SZ",
+      "quote_timestamp": "2026-12-31T09:35:18+08:00",
+      "real_position_action": false,
+      "reason": "TERMINAL_PRESERVED",
+      "risk_price": 8.65,
+      "signal_id": "sig_72363105c359ae8d615def2e",
+      "slot": "09:35",
+      "source_timestamp": "2026-12-31T07:30:24+08:00",
+      "source_type": "TODAY_CANDIDATES",
+      "stop": 8.65,
+      "strategy": "首阴",
+      "symbol": "000721",
+      "terminal": true,
+      "tp1": 11.9,
+      "tp2": 12.46,
+      "trade_date": "2026-12-31",
+      "trading_day_id": "CN_A_20261231",
+      "trigger": 11.33,
+      "trigger_confirmed": false,
+      "volume": 39949408.0
+    },
+    {
+      "action": "WATCH",
+      "amount": 205335630.0,
+      "code": "603169",
+      "definition": {
+        "baseline": 6.91,
+        "baseline_basis": "CANDIDATE_DAY_CLOSE_REQUIRED",
+        "benchmark_symbol": "000001.SH",
+        "buy_condition": {
+          "high": 7.71,
+          "low": 7.6,
+          "type": "PRICE_IN_ZONE"
+        },
+        "candidate_id": "2026-12-31:05:603169",
+        "code": "603169",
+        "code_sha256": "88d009e4280032deb64400221bca10e2d69a5fc4b6ce85da1b2005571489510c",
+        "confirm_condition": {
+          "type": "PRICE_IN_ZONE_AND_MARKET_GATE"
+        },
+        "confirm_conditions": {
+          "type": "PRICE_IN_ZONE_AND_MARKET_GATE"
+        },
+        "created_at": "2026-12-31T07:30:28.944801+08:00",
+        "execution_zone": [
+          7.6,
+          7.71
+        ],
+        "experiment_id": "forward-paper:6ce247a",
+        "funding_basis": "funding-sha256:1541884d3381af7346c203b48db89d4f3fba170bf24ec2303aced34d57a401e1",
+        "input_sha256": "8b890045a41bd8fac31dee4e54e7be46b4433cfc6a2cf3634a7ab9ef940b8909",
+        "last_transition": "2026-12-31T07:30:28.944801+08:00",
+        "last_update": "2026-12-31T07:30:28.944801+08:00",
+        "limit_up": 7.6,
+        "mainline_hypothesis": null,
+        "name": "兰石重装",
+        "rank_0730": 5,
+        "risk_level": "UNASSESSED",
+        "risk_price": 6.11,
+        "sector_membership_observed_at": "2026-12-31T06:45:07.699003+08:00",
+        "sector_symbols": [
+          "881118.TI",
+          "884080.TI"
+        ],
+        "setup_type": "首阴",
+        "signal_id": "sig_890e43afb19ac7e235d01e1b",
+        "source_scan_priority": 61.3822997,
+        "source_score": null,
+        "source_score_deprecated": "renamed_to_scan_priority_20261014; it is tactics*20 + turnover, not an edge estimate",
+        "source_tactics": [
+          "首阴",
+          "容量中军",
+          "趋势突破"
+        ],
+        "source_timestamp": "2026-12-31T07:30:24+08:00",
+        "source_type": "TODAY_CANDIDATES",
+        "status": "WATCH",
+        "stop": 6.11,
+        "strategy": "首阴",
+        "strategy_family": "龙头首阴",
+        "strategy_id": "dragon_first_yin",
+        "strategy_version": "v1.0.2-20260930",
+        "symbol": "603169",
+        "time_stop": "2026-12-31T14:50:00+08:00",
+        "top2_fixed": false,
+        "tp1": 7.98,
+        "tp2": 8.36,
+        "trade_date": "2026-12-31",
+        "trading_date": "2026-12-31",
+        "trigger": 7.6,
+        "trigger_high": 7.71,
+        "trigger_low": 7.6,
+        "trigger_range": {
+          "high": 7.71,
+          "low": 7.6,
+          "reference_price": 7.6
+        }
+      },
+      "execution_checked_at": "2026-12-31T09:36:21.949778+08:00",
+      "execution_eligible": false,
+      "execution_zone": [
+        7.6,
+        7.71
+      ],
+      "fill": null,
+      "high": 7.0,
+      "join_status": "PASS",
+      "last_price": 6.93,
+      "limit_down": null,
+      "limit_up": null,
+      "low": 6.66,
+      "model_only": true,
+      "name": "兰石重装",
+      "new_state": "WATCH",
+      "observed_at": "2026-12-31T09:35:34.047968+08:00",
+      "old_state": "WATCH",
+      "open": 6.85,
+      "price": 6.93,
+      "quote_symbol": "603169.SH",
+      "quote_timestamp": "2026-12-31T09:35:18+08:00",
+      "real_position_action": false,
+      "reason": "PRICE_OUTSIDE_TRIGGER_ZONE",
+      "risk_price": 6.11,
+      "signal_id": "sig_890e43afb19ac7e235d01e1b",
+      "slot": "09:35",
+      "source_timestamp": "2026-12-31T07:30:24+08:00",
+      "source_type": "TODAY_CANDIDATES",
+      "stop": 6.11,
+      "strategy": "首阴",
+      "symbol": "603169",
+      "terminal": false,
+      "tp1": 7.98,
+      "tp2": 8.36,
+      "trade_date": "2026-12-31",
+      "trading_day_id": "CN_A_20261231",
+      "trigger": 7.6,
+      "trigger_confirmed": false,
+      "volume": 30077562.0
+    },
+    {
+      "action": "WATCH",
+      "amount": 356408180.0,
+      "code": "002708",
+      "definition": {
+        "baseline": 30.38,
+        "baseline_basis": "CANDIDATE_DAY_CLOSE_REQUIRED",
+        "benchmark_symbol": "000001.SH",
+        "buy_condition": {
+          "high": 33.13,
+          "low": 32.64,
+          "type": "PRICE_IN_ZONE"
+        },
+        "candidate_id": "2026-12-31:03:002708",
+        "code": "002708",
+        "code_sha256": "88d009e4280032deb64400221bca10e2d69a5fc4b6ce85da1b2005571489510c",
+        "confirm_condition": {
+          "type": "PRICE_IN_ZONE_AND_MARKET_GATE"
+        },
+        "confirm_conditions": {
+          "type": "PRICE_IN_ZONE_AND_MARKET_GATE"
+        },
+        "created_at": "2026-12-31T07:30:28.944801+08:00",
+        "execution_zone": [
+          32.64,
+          33.13
+        ],
+        "experiment_id": "forward-paper:6ce247a",
+        "funding_basis": "funding-sha256:1541884d3381af7346c203b48db89d4f3fba170bf24ec2303aced34d57a401e1",
+        "input_sha256": "8b890045a41bd8fac31dee4e54e7be46b4433cfc6a2cf3634a7ab9ef940b8909",
+        "last_transition": "2026-12-31T07:30:28.944801+08:00",
+        "last_update": "2026-12-31T07:30:28.944801+08:00",
+        "limit_up": 33.42,
+        "mainline_hypothesis": null,
+        "name": "光洋股份",
+        "rank_0730": 3,
+        "risk_level": "UNASSESSED",
+        "risk_price": 28.91,
+        "sector_membership_observed_at": "2026-12-31T06:45:07.699003+08:00",
+        "sector_symbols": [
+          "881126.TI",
+          "884290.TI"
+        ],
+        "setup_type": "首阴",
+        "signal_id": "sig_fea2bf297c09de9c43550650",
+        "source_scan_priority": 62.3796667,
+        "source_score": null,
+        "source_score_deprecated": "renamed_to_scan_priority_20261014; it is tactics*20 + turnover, not an edge estimate",
+        "source_tactics": [
+          "首阴",
+          "容量中军",
+          "趋势突破"
+        ],
+        "source_timestamp": "2026-12-31T07:30:24+08:00",
+        "source_type": "TODAY_CANDIDATES",
+        "status": "WATCH",
+        "stop": 28.91,
+        "strategy": "首阴",
+        "strategy_family": "龙头首阴",
+        "strategy_id": "dragon_first_yin",
+        "strategy_version": "v1.0.2-20260930",
+        "symbol": "002708",
+        "time_stop": "2026-12-31T14:50:00+08:00",
+        "top2_fixed": false,
+        "tp1": 34.27,
+        "tp2": 35.9,
+        "trade_date": "2026-12-31",
+        "trading_date": "2026-12-31",
+        "trigger": 32.64,
+        "trigger_high": 33.13,
+        "trigger_low": 32.64,
+        "trigger_range": {
+          "high": 33.13,
+          "low": 32.64,
+          "reference_price": 32.64
+        }
+      },
+      "execution_checked_at": "2026-12-31T09:36:21.950020+08:00",
+      "execution_eligible": false,
+      "execution_zone": [
+        32.64,
+        33.13
+      ],
+      "fill": null,
+      "high": 31.86,
+      "join_status": "PASS",
+      "last_price": 31.8,
+      "limit_down": null,
+      "limit_up": null,
+      "low": 29.99,
+      "model_only": true,
+      "name": "光洋股份",
+      "new_state": "WATCH",
+      "observed_at": "2026-12-31T09:35:34.047968+08:00",
+      "old_state": "WATCH",
+      "open": 30.13,
+      "price": 31.8,
+      "quote_symbol": "002708.SZ",
+      "quote_timestamp": "2026-12-31T09:35:18+08:00",
+      "real_position_action": false,
+      "reason": "PRICE_OUTSIDE_TRIGGER_ZONE",
+      "risk_price": 28.91,
+      "signal_id": "sig_fea2bf297c09de9c43550650",
+      "slot": "09:35",
+      "source_timestamp": "2026-12-31T07:30:24+08:00",
+      "source_type": "TODAY_CANDIDATES",
+      "stop": 28.91,
+      "strategy": "首阴",
+      "symbol": "002708",
+      "terminal": false,
+      "tp1": 34.27,
+      "tp2": 35.9,
+      "trade_date": "2026-12-31",
+      "trading_day_id": "CN_A_20261231",
+      "trigger": 32.64,
+      "trigger_confirmed": false,
+      "volume": 11632278.0
+    }
+  ],
+  "slot": "09:35",
+  "slot_id": "09:35",
+  "trade_date": "2026-12-31",
+  "trading_day_id": "CN_A_20261231"
+}
